@@ -5,7 +5,7 @@ title: Home
 
 # AI News Daily
 
-由 [Horizon](https://github.com/Poseiden/Horizon) 每日自动生成：采集 X/Twitter 推文 → 本地模型评分筛选 → 每天北京时间 15:30 发布到本站。
+由 [Horizon](https://github.com/Poseiden/Horizon) 每日自动生成：采集 X/Twitter 推文 → 本地模型评分筛选 → 每天北京时间 07:00 自动运行（前一天 23:00 UTC 触发），运行完成后发布到本站。
 
 ## 每日日报
 
