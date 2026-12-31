@@ -6,85 +6,71 @@ lang: "en"
 ---
 
 {% raw %}
-> From 187 items, 13 important content pieces were selected
+> From 207 items, 14 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [Qwen releases Qwen-Audio-4 series: full-duplex Live, 153-language ASR, 138-language TTS](#item-tech-news-1) ⭐️ 7.0/10
-2. [Letta swarm test: peer-to-peer message board beat manager-plus-workers on vLLM decoding task](#item-tech-news-2) ⭐️ 6.0/10
-3. [Alibaba's Qwen team releases Qwen-Image-3.5 image generation and editing model](#item-tech-news-3) ⭐️ 5.0/10
-4. [Unsloth Creative Studio bundles local image, video and audio generation in one desktop app](#item-tech-news-4) ⭐️ 5.0/10
-5. [Post claims Qwen4-35B-A3B quantizations cut weight memory from 69GB to 12–15GB](#item-tech-news-5) ⭐️ 5.0/10
-6. [Ant Group's Agent-Venus computer-use agents land in 125B and 35B open weights](#item-tech-news-6) ⭐️ 5.0/10
-7. [Developer reports local MiniMax H3 video generation times on Apple Silicon and RTX 2070](#item-tech-news-7) ⭐️ 5.0/10
-8. [Latent Space Programming: LLM rewrites a video model's latents mid-generation](#item-tech-news-8) ⭐️ 5.0/10
-9. [BLACKBOX AI claims CPU-only WeightGuard-4B scans and heals model-weight backdoors](#item-tech-news-9) ⭐️ 5.0/10
-10. [Unverified post: China Telecom's AI unit open-sources Xing4.1-Flash, a 285B Ascend-trained MoE](#item-tech-news-10) ⭐️ 4.0/10
-11. [Roundup: reported Oracle–Broadcom loan for OpenAI chips; Qwen ships image and audio models](#item-tech-news-11) ⭐️ 4.0/10
-12. [Tweet pitches router ranking 83 abliterated models by multi-turn loop rate](#item-tech-news-12) ⭐️ 4.0/10
-13. [4.2GB Q4\_0 checkpoint is not the full VRAM requirement for Qwen-Image-2.1 Omni v0.2](#item-tech-news-13) ⭐️ 4.0/10
+1. [Post debunks "instant root" framing of 26-year-old glibc flaw CVE-2026-136270](#item-tech-news-1) ⭐️ 7.0/10
+2. [Qwen-Image-3.5: 100+ edit rounds, 10 references, native RGBA output](#item-tech-news-2) ⭐️ 6.0/10
+3. [Open-source AI character reference workbench bundles 7,162 pose, clothing and character-sheet entries](#item-tech-news-3) ⭐️ 5.0/10
+4. [Roundup: two no-card free API offers — Adaption's 1,000 credits and DeepL's 1M characters](#item-tech-news-4) ⭐️ 5.0/10
+5. [Saladday claims 73.2B tokens distilled into a 20,916-line rule-based English-to-Chinese translator](#item-tech-news-5) ⭐️ 5.0/10
+6. [X post claims AI video models need far less VRAM than LLMs](#item-tech-news-6) ⭐️ 5.0/10
+7. [YiMu v1 open weights: text-directed real-time talking avatars](#item-tech-news-7) ⭐️ 5.0/10
+8. [Unsloth adds Creative Studio desktop app for local image, video and audio generation](#item-tech-news-8) ⭐️ 5.0/10
+9. [Qwen-Audio-4-ASR tops Artificial Analysis ASR ranking by 0.01 points](#item-tech-news-9) ⭐️ 4.0/10
+10. [FreeVideo claims local MiniMax H3 video generation on 8GB VRAM](#item-tech-news-10) ⭐️ 4.0/10
+11. [Ry: single-file coding agent for macOS, Linux and WSL](#item-tech-news-11) ⭐️ 4.0/10
+12. [Report: Alibaba's HappyWan undercuts Seedance on price; Seedance 3.0 planned](#item-tech-news-12) ⭐️ 4.0/10
+13. [Claim: four DGX Sparks serve stock DeepSeek-V4.1-Flash-1214 at 1M-token context](#item-tech-news-13) ⭐️ 4.0/10
+14. [Unverified post claims BLACKBOX AI open-sourced CPU-only backdoor scanner WeightGuard-4B](#item-tech-news-14) ⭐️ 4.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Qwen releases Qwen-Audio-4 series: full-duplex Live, 153-language ASR, 138-language TTS](https://x.com/Alibaba_Qwen/status/2138470285439598687) ⭐️ 7.0/10
+### [Post debunks "instant root" framing of 26-year-old glibc flaw CVE-2026-136270](https://x.com/chengfu588728/status/2138516753013674360) ⭐️ 7.0/10
 
-Alibaba's Qwen team announced the Qwen-Audio-4 series, three separately named models covering real-time speech interaction, recognition, and synthesis: Qwen-Audio-4-Live, Qwen-Audio-4-ASR, and Qwen-Audio-4-TTS. The team describes Live as a native full-duplex model that listens and speaks simultaneously and runs conversation and task execution in parallel; ASR claims multimodal context-enhanced recognition in 153 languages with real-time speaker diarization, visual context, and controllable text refinement; TTS claims controllable generation in 138 languages with independent control of voice identity and speaking style. The post states the series is available now with links to each model, but it provides no benchmarks, architecture or training details, licensing terms, or technical report, so the capability and language-coverage figures are vendor claims rather than independently measured results.
+A Chinese-language post analyzing CVE-2026-136270 argues that the widely shared "root without a password prompt" framing of a 26-year-old glibc bug overstates what is actually a local privilege escalation flaw affecting glibc 2.2 through 2.44. The post traces the defect to a line of code added in November 2000: the OUTPUT\_CHARSET environment variable is not sanitized and is passed into AT\_SECURE \(setuid\) programs such as su, so a local attacker can supply a crafted character set — UTF-7, ISO-2022 or EBCDIC — that changes translated printf output and in some cases injects attacker-controlled format directives that run with root privileges. It puts the severity at CVSS 7.8, says the upstream fix is glibc 2.45 with distribution backports, and notes that musl-based systems such as stock Alpine fall outside the affected range. The post stresses that exploitation still requires an existing local shell and the ability to run setuid binaries, which makes multi-user hosts the priority, and attributes the discovery to AI-assisted fuzzing that hit a UTF-7-related error — a claim it sources only vaguely, without links to the original research or advisories.
 
-twitter · Alibaba\_Qwen · Dec 31, 03:00
+twitter · chengfu588728 · Dec 31, 06:05
 
-**「Earlier Qwen speech models」** Qwen's speech work previously included the open-source Qwen3-ASR family, whose 1.7B and 0.6B models supported language identification and recognition in 52 languages and dialects and were built on the audio understanding of the Qwen3-Omni foundation model. Against that earlier recognition line, the announced 153-language ASR coverage and the bundling of full-duplex dialogue and controllable synthesis into one series represent a substantially broader scope than Qwen's prior audio releases.
+**「The underlying advisory」** CVE-2026-136270 was published on December 8, 2026, describing how the unsanitized OUTPUT\_CHARSET environment variable is passed to AT\_SECURE programs in GNU C Library versions 2.2 to 2.44, which may allow an attacker to supply a crafted value and escalate privileges \(tool-1-1\). Reporting the following day said fixes were available for Ubuntu and Debian \(tool-1-2\), and one research write-up states that the researchers reproduced the bug on Debian, Ubuntu, RHEL, Fedora, Amazon Linux and Arch and helped glibc fix it \(tool-1-3\).
 
-**「What developers should check」** Because the three capabilities ship as separate models, teams building voice agents can adopt only the piece they need — for example Qwen-Audio-4-ASR for transcription with diarization — but the announcement gives no accuracy figures, latency numbers, or license terms, so anyone evaluating it for production or commercial use will need the model documentation and their own testing before committing.
+**「What operators should do」** Operators of multi-user Linux hosts should apply the distribution glibc updates and reboot, since Ubuntu's USN-9730-1 notice from December 8, 2026 lists corrected package versions and states that a standard system update will make the necessary changes \(tool-3-1\). Because the Ubuntu and Debian notices bundle several glibc CVEs together, a routine update brings in more than this single fix \(tool-3-3\). Machines that skip automatic security updates, or that update without rebooting, keep running the old library in memory.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://github.com/QwenLM/Qwen3-ASR">GitHub - QwenLM/ Qwen 3- ASR : Qwen 3- ASR is an open-source series ...</a></li>
+<li><a href="https://ubuntu.com/security/CVE-2026-136270">CVE-2026-136270 | Ubuntu</a></li>
+<li><a href="https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html">26-Year-Old glibc Flaw Could Let Local Attackers Escalate ...</a></li>
+<li><a href="https://wakefield.co/research/glibc-local-privilege-escalation">glibc local root bug, CVE-2026-136270 · Wakefield</a></li>
+<li><a href="https://ubuntu.com/security/notices/USN-9730-1">USN-9730-1: GNU C Library vulnerabilities | Ubuntu security ...</a></li>
+<li><a href="https://protect.computer/news/2026-12-09-glibc-output-charset-setuid-cve-2026-136270/">26-Year-Old glibc Flaw CVE-2026-136270 Fixed in Ubuntu, Debian</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#speech-ai`, `#model-release`, `#alibaba-qwen`, `#text-to-speech`, `#voice-agents`
+**Tags**: `#glibc`, `#local-privilege-escalation`, `#linux-security`, `#patch-management`, `#ai-assisted-fuzzing`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Letta swarm test: peer-to-peer message board beat manager-plus-workers on vLLM decoding task](https://x.com/LLLMagentic/status/2138496723458609190) ⭐️ 6.0/10
+### [Qwen-Image-3.5: 100+ edit rounds, 10 references, native RGBA output](https://x.com/Alibaba_Qwen/status/2138184689110405281) ⭐️ 6.0/10
 
-A post summarizing a Letta experiment reports that changing only how agents coordinated — not the model or hardware — moved results from +12.6% to +42.3% on a task of speeding up vLLM decoding, run with Claude Opus 5.5 at max effort on 8 B300 GPUs over 6 hours. The three designs compared were a Message Board \(workers post to a shared channel and DM each other\), a Metaharness \(one manager with isolated workers, described as the default in most agent products\), and Dynamic Workflows \(an orchestrator that writes code to spawn workers\); the peer-to-peer message board came out ahead, with the post citing instances of one worker flagging a teammate's broken optimization and another DMing an edge-case fix 36 seconds later. The post also flags two caveats: chatty swarms cost more because communication consumes tokens, and the gains scale with model capability — GPT-6.3 Astra went from +13.7% solo to +33.6% in a swarm, while DeepSeek V4.1 Flash went only from +6.8% to +11.3%. This is a vendor's own experiment relayed through a social-media post: the supplied material includes no methodology, benchmark definition, run counts, or variance, and the figures cannot be independently verified from it.
-
-twitter · LLLMagentic · Dec 31, 04:45
-
-**「Coordination topologies as a design choice」** Multi-agent systems have to decide how agents exchange information, and Letta's own write-up on swarm architectures describes Message Board, Metaharness, and Dynamic Workflows as distinct options, including code-based orchestration through purpose-built SDKs that define how agents are spawned and communicate. The manager-plus-isolated-workers pattern the post calls out as the common default routes all coordination through a single orchestrator, so workers cannot see or correct each other's work directly.
-
-**「What builders should weigh」** Teams building on orchestrator-routed designs may need to test whether letting workers message each other improves outcomes on their own tasks, while budgeting for the higher token spend that peer-to-peer traffic implies. The tradeoff is not one-sided: practitioner write-ups note that direct agent-to-agent communication is simpler to implement but harder to debug at scale, and that distributing control removes the single point of failure a supervisor topology creates — so a topology change should be evaluated against observability and cost, not just task score.
-
-**Tags**: `#multi-agent-systems`, `#agent-orchestration`, `#llm-inference-optimization`, `#benchmarks`, `#ai-engineering`
-
----
-
-<a id="item-tech-news-3"></a>
-### [Alibaba's Qwen team releases Qwen-Image-3.5 image generation and editing model](https://x.com/Alibaba_Qwen/status/2138184689110405281) ⭐️ 5.0/10
-
-Alibaba's Qwen team announced Qwen-Image-3.5, a single model for text-to-image, image-to-image, and multi-turn editing, available through QwenCloud. The company claims it holds pixel-level consistency across 100+ successive edit rounds, accepts up to 10 reference images fused into one output, produces native four-channel RGBA images with transparency, and renders text in dozens of languages. Listed API pricing is $0.008 per input image \(both 1K and 2K\), $0.012 per 1K output image, and $0.024 per 2K output image. Every capability claim in the announcement is self-reported: the post provides no benchmarks, evaluation methodology, architecture details, license terms, or comparison against the previous version.
+Alibaba's Qwen team released Qwen-Image-3.5 on December 30, an image generation and editing model that supports text-to-image, image-to-image, and multi-turn editing. The team claims pixel-level consistency in unedited regions across more than 100 successive edit rounds, fusion of up to 10 reference images \(people, objects, scenes, styles\) into one output, native four-channel RGBA output intended for posters and game engines, and native rendering of dozens of languages. Pricing is per image: $0.008 for input at both 1K and 2K, and $0.012 for 1K output or $0.024 for 2K output. The announcement supplies no benchmarks, architecture details, or license terms, and the capability figures are vendor claims rather than independently measured results.
 
 twitter · Alibaba\_Qwen · Dec 30, 08:05
 
-**「Where it fits」** Qwen-Image is Alibaba's image model line, and QwenCloud's model page describes Qwen-Image-3.5 as a unified generation-and-editing model that, compared with its predecessor, delivers faster inference and improved visual consistency. The model is listed as proprietary rather than open-weight, and the Image Edit Arena leaderboard ranks it \#4 of 68 models with a score of 1,481.
+**「Predecessor」** Alibaba shipped Qwen Image 3.0 in July 2026 without benchmark numbers, a technical report, or open model weights, a departure from earlier releases in the family that came with technical reports and, for the first generation, permissively licensed weights \(tool-2-1\). The 3.5 post continues that pattern of announcing capabilities and pricing without published evaluation data, directing readers instead to a blog post and QwenCloud.
 
-**「Cost and access implications」** Because the model is billed per image on both the input and output side, editing workflows cost more than the headline output price suggests: at the posted rates a single 1K edit runs $0.020 \($0.008 input + $0.012 output\) and a 2K edit $0.032, so a 100-round chain that re-uploads the previous image each round would total roughly $2.00 to $3.20. Teams that need self-hosted or locally run weights cannot use this release, since access is through the QwenCloud API; third-party listings describe the model as building on Qwen Image 3.0 Pro with a dedicated successive-edit mode, up to 10 reference images, and native transparency, and one API provider documents up to six images per text request at sizes up to 2048 × 2048.
-
-**「Pushback on the pricing framing」** A Chinese-language post included in the supplied material argues that the release is being misread: the author says they checked Hugging Face, QwenCloud, and Google's pricing pages and found no open weights for Qwen-Image-3.5, so it is API-only, and that the widely circulated "about $0.01 per image" figure understates editing costs because input images are billed separately. The same post claims Gemini Nano Banana 3 outputs at $0.0336 for 1K and $0.0504 for 2K, which would make Qwen cheaper for ordinary generation but roughly comparable at 10-reference 2K fusion; those comparisons are the author's own checking and are not independently verified here.
+**「What it means for adopters」** The published rates make long iterative edit chains cheap to prototype: a 100-step chain that feeds each output back as the next input costs roughly $1.20 in 1K output plus $0.80 in input fees, about $2 total. Third-party API platforms already list the model with output up to 2K and up to 10 references, so teams can evaluate it outside QwenCloud \(tool-3-1\). Because the 100-round consistency figure comes only from vendor demonstrations, and one account in the supplied material reports that the consistency-editing mode and forced transparent-background output cannot be enabled at the same time, teams needing transparent assets in long edit chains should test round 1 versus round 100 output on their own images before building workflows on it.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1">Qwen - Image - 3 . 5 - QwenCloud</a></li>
-<li><a href="https://arena.ai/leaderboard/image/image-edit/single-image/models/qwen-image-3.5-xom5">Qwen - Image - 3 . 5 : rank, score, and price on the Image Edit Arena</a></li>
+<li><a href="https://reapi.ai/models/qwen-image-3">Qwen Image 3 .0 — Dense Layouts &amp; Readable Text</a></li>
 <li><a href="https://nanobanana.io/models/qwen-image-3-5">Qwen Image 3 . 5 AI Image Generator &amp; Editor | Nano Banana</a></li>
-<li><a href="https://www.atlascloud.ai/">AI Creation Engine: Video, Image &amp; LLM APIs | Atlas Cloud</a></li>
 
 </ul>
 </details>
@@ -93,230 +79,284 @@ twitter · Alibaba\_Qwen · Dec 30, 08:05
 
 ---
 
+<a id="item-tech-news-3"></a>
+### [Open-source AI character reference workbench bundles 7,162 pose, clothing and character-sheet entries](https://x.com/AIAIISWANG/status/2138518354172534846) ⭐️ 5.0/10
+
+A Chinese-language open-source project promoted in a post as an "AI character reference and synthesis workbench" bundles character sheets, poses, clothing and portrait references into a searchable library that auto-composes a reference image and writes Chinese and English prompts. The post claims 13,395 GitHub stars \(up 2,377 in one week\) and 7,162 data entries: 1,000 original character sheets with front, side and back views plus clothing breakdowns, 1,439 pose white models with matching depth maps, more than 3,000 clothing sets, and roughly 1,500 portrait and hairstyle references. Generated output can be routed to Gemini, GPT Image, Qwen, Doubao or a local ComfyUI install, and the project ships a ComfyUI plugin plus a keyless MCP interface, so users without an API key can copy the prompts into other tools. The code is MIT-licensed while the images stay under their original authors' copyright, and the gallery includes a small number of adult-oriented body references that safety mode hides by default; the star and dataset figures are the post's own claims and were not independently verified.
+
+twitter · AIAIISWANG · Dec 31, 06:11
+
+**「Background」** Chinese-language pose reference galleries already serve this workflow: ai-pose-gallery-zh merged pose, clothing and portrait galleries into one searchable library with thousands of white-model poses, installed by cloning into ComfyUI's custom-nodes directory so its nodes can be called directly on the canvas \(tool-1-3\). Its PoseGalleryNode outputs a pose image plus prompt and can toggle between a plain model and a depth map, delivered through a ComfyUI plugin built in Python with a LiteGraph frontend extension \(tool-1-1\). The project described in the post follows the same gallery-plus-plugin pattern while adding character setting cards and automatic reference-sheet composition.
+
+**「Impact」** The MIT license covers the code only — the post states the images remain under their original authors' copyright — so teams cannot assume the bundled reference sheets are cleared for commercial reuse. Adoption is otherwise low-friction, since the MCP interface needs no API key and prompts can be copied into other tools, but the gallery does include adult-oriented body references that are hidden only while safety mode is enabled. It is a reference-and-prompting approach rather than a trained model; other ComfyUI workflows attack the same consistency problem by training a LoRA from a character sheet or generating multi-angle, identity-locked variations from a single prompt \(tool-3-1, tool-3-3\).
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://github.com/anhao/ai-pose-gallery-zh">GitHub - anhao/ ai -pose-gallery-zh: Open-source AI Character...</a></li>
+<li><a href="https://www.sucaizy.com/13828/html">Github 上斩获7.3K stars，超宝藏的 AI ...</a></li>
+<li><a href="https://www.runflow.io/blog/comfyui-consistent-characters-flux">ComfyUI Consistent Character With FLUX (2026 Guide)</a></li>
+<li><a href="https://github.com/hexclouds14/comfyui-character-workflow/tree/main">ComfyUI Character Sheet Workflow - GitHub</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#ai-image-generation`, `#open-source`, `#character-consistency`, `#comfyui`, `#mcp`
+
+---
+
 <a id="item-tech-news-4"></a>
-### [Unsloth Creative Studio bundles local image, video and audio generation in one desktop app](https://x.com/superalesha/status/2138298541118501258) ⭐️ 5.0/10
+### [Roundup: two no-card free API offers — Adaption's 1,000 credits and DeepL's 1M characters](https://x.com/chuhaiaaa/status/2138516057799180634) ⭐️ 5.0/10
 
-Unsloth has released Creative Studio, described in the announcement as a free, open-source desktop app for Mac, Windows and Linux that runs image generation, video with audio, speech and voice cloning, music stem separation and chat locally. The headline packaging change is that chat, image, video and audio now run on GGUF models by default, so new Windows and Linux installs skip the 1–2 GB PyTorch download and fetch PyTorch only when the user starts LoRA training. Vendor-reported speedups include Qwen4 decode more than 10% faster, small safetensors 2.5–12x faster on an RTX 5090, Wan 2.2 5B video up to 1.4x faster on two 16 GB NVIDIA GPUs, and Krea-2-Turbo image generation dropping from 32–55 seconds to about 15 seconds on a 16 GB AMD RX 9060 XT. These claims come from a third-party enthusiast post quoting Unsloth's own announcement, and the post supplies no benchmarks, licensing detail or independent verification.
+A Chinese-language roundup by @chuhaiaaa describes two free API allowances circulating on the timeline that require no credit card: Adaption's 1,000 credits for new accounts, usable against DeepSeek, GLM, Qwen and Gemma through OpenAI-compatible endpoints, and DeepL's API Developer free tier, which the post says is now a one-time 1,000,000-character allowance replacing an earlier tier of 500,000 characters per month. The post's main value is cautionary rather than technical: it flags that the credit's dollar value is disputed, with some posts claiming 1 Credit = $1 \(about $1,000\) while others read the documentation as implying roughly $0.01 per credit \(about $10\), and it attributes token estimates — such as roughly 3.33 billion input tokens for DeepSeek V4.1 Flash — to bloggers working from the official price list rather than to the author's own testing. The post also reports free-tier rate limits of 25 requests and 250,000 tokens per minute for Adaption, and states that its figures reflect the time of writing and should be checked against official pages.
 
-twitter · superalesha · Dec 30, 15:37
+twitter · chuhaiaaa · Dec 31, 06:02
 
-**「Why the GGUF default matters」** Unsloth's existing tooling is centered on accelerating model fine-tuning and training with custom kernels, so Creative Studio extends that work into a single end-user desktop application. The packaging change is significant because PyTorch has been the usual runtime dependency for local generative workloads, whereas GGUF is a quantized model format that lets inference run without it. The post frames the friction being removed as the need to maintain separate Python environments per tool and rely on ComfyUI working out of the box.
+**「Background」** DeepL's API Developer plan is the vendor's free tier for testing its translation API; DeepL's help center states that it carries a total translation limit of 1,000,000 characters that does not reset, after which users must upgrade to the paid Growth plan. Adaption Labs is a platform for adapting data and building model-ready training datasets, and is listed as giving new sign-ups 1,000 free credits with no card required.
 
-**「What users should check」** Windows and Linux users no longer face a multi-gigabyte PyTorch download before first use, but the practical limits are hardware- and stage-dependent: the post's own follow-up notes the desktop app is beta, video generation requires a GPU or Apple Silicon Mac, and only small models such as Kokoro and PocketTTS run offline without a GPU. Anyone weighing it against paid image, video or music subscriptions should treat the quoted speedups as vendor-reported and unverified rather than measured.
+**「What to check before claiming」** Developers wiring either allowance into automated pipelines should confirm the actual credit value in their own console and DeepL's per-document billing rules first: the post reports that Word, PPT, Excel and PDF files are charged a 50,000-character minimum each, which would cap the 1,000,000 characters at roughly 20 small files, while plain text, HTML and subtitle formats are billed by actual character count. It also warns that DeepL lists "delete text immediately after translation" as a paid Growth-tier benefit and that datasets exported from Adaption's free tier to Hugging Face or Kaggle default to public, so confidential documents and customer data should not be routed through the free tiers.
 
-**Tags**: `#local-ai`, `#open-source`, `#generative-ai`, `#model-inference`, `#developer-tools`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://onehack.st/t/adaption-labs-1-000-free-credits-no-card-deepseek-qwen-model-training/328085">Adaption Labs — 1,000 free credits , no card: DeepSeek , Qwen ...</a></li>
+<li><a href="https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans">DeepL API plans – DeepL Help Center | How Can We Help You?</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#free API credits`, `#LLM APIs`, `#DeepL`, `#open-source models`, `#pricing transparency`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Post claims Qwen4-35B-A3B quantizations cut weight memory from 69GB to 12–15GB](https://x.com/lemonDefi1/status/2138497175042560500) ⭐️ 5.0/10
+### [Saladday claims 73.2B tokens distilled into a 20,916-line rule-based English-to-Chinese translator](https://x.com/saladday/status/2138515899762237756) ⭐️ 5.0/10
 
-An X thread by @lemonDefi1 walks through GGUF quantization variants of Qwen4-35B-A3B, stating that weight memory drops from roughly 69GB to about 12–15GB and that the IQ2\_S file is 11.88GB while "reportedly" retaining 95.3% of reference performance, with IQ3\_XXS or IQ3\_S offered as a better memory-versus-benchmark balance depending on hardware. The post claims the smaller quants can run on GPUs with as little as 4GB of VRAM by keeping part of the model in system RAM, while recommending roughly 16GB of VRAM for a more comfortable deployment. It stresses that file size is not runtime memory — KV cache, inference buffers, temporary tensors and backend overhead add on top — and that RAM/GPU offloading raises latency depending on CPU, memory bandwidth, GPU, PCIe connection and inference engine. The key figures are hedged as "reportedly," and the excerpt supplies no benchmark tables, methodology or links to primary evidence.
+MiniMax researcher saladday says the team spent 73.2B tokens with an internal MiniMax model to build an English-to-Chinese translator that consumes zero model tokens at runtime, delivered as 20,916 lines of Python made up of dictionaries and if-else statements. The post frames this as a new kind of scaling curve — one plotted over a piece of code rather than model weights — and says the team will keep investing compute to see whether a rule-based translator can beat a neural one. The headline claim that translation is "solved" is asserted rather than demonstrated: the post offers no benchmarks, no quality or latency comparison against neural baselines, no methodology, and only a link as a demo.
 
-twitter · lemonDefi1 · Dec 31, 04:47
+twitter · saladday · Dec 31, 06:01
 
-**「Background: quantization and GGUF variants」** Quantization stores model weights at lower precision to reduce the memory needed to load a model, and GGUF — the format used by llama.cpp — labels these variants with names such as IQ2\_S and IQ3\_XXS. Third-party Qwen4-35B-A3B GGUF repositories already publish IQ2\_XXS and IQ1\_S files, and one reports that calibration against plain llama-quantize lowers KL divergence by 4% at Q6\_K\_XL up to 25% at IQ1\_S, showing that quality loss varies by quantization type rather than being uniform.
+**「Heuristic Learning」** The post credits Jiayi Weng's \(@Trinkle23897\) "Heuristic Learning" as its inspiration: a paradigm in which an LLM iteratively writes and revises explicit code and rules instead of relying on gradient updates to model weights, which Weng has argued makes anything continuously iterable on a candidate for the next paradigm. Related work in that line includes HL-ImageNet, which uses a non-neural code pipeline to test how far code-based heuristic updates can go on a constrained ImageNet-style perception task, and Medical Heuristic Learning, an LLM-driven framework for building interpretable, auditable clinical decision rules.
 
-**「What to check before trying it」** Developers should verify runtime support before downloading, since the low-VRAM offloading setup depends on an engine that handles the model. Unsloth's documentation lists GGUF files, RAM/VRAM requirements and llama.cpp instructions for Qwen4-35B-A3B, while a hardware-requirements page frames the model as one for 32GB cards and up and warns that LM Studio or older llama.cpp builds may not support Qwen 4 until updated.
+**「What it means in practice」** If the approach holds up, the cost structure of translation changes: a large one-time token spend is replaced at runtime by deterministic Python execution with no per-request model inference. On the evidence in this post, though, there is nothing to evaluate or adopt — no quality scores, no neural baseline, and no described method — so anyone wanting to check the claim would need the linked demo or a fuller technical writeup.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B-GGUF">bottlecapai/ThinkingCap- Qwen 4 - 35 B - A 3 B - GGUF · Hugging Face</a></li>
-<li><a href="https://canitrun.dev/models/qwen4-35b-a3b/">Qwen 4 35 B - A 3 B VRAM Requirements</a></li>
-<li><a href="https://unsloth.ai/docs/models/qwen4">Qwen 4 35 B - A 3 B : How to Run Locally | Unsloth Documentation</a></li>
+<li><a href="https://github.com/Trinkle23897">Trinkle23897 (Jiayi Weng) · GitHub GitHub - Trinkle23897/learning-beyond-gradients: Heuristic ... Learning Beyond Gradients - trinkle23897.github.io Jiayi Weng - n+e&#x27;s blog Jiayi Weng on X: &quot;@ColinYu14116982 That’s exact why you need ... Medical Heuristic Learning: An LLM-Driven Framework for ... Medical Heuristic Learning: An LLM-Driven Framework for ...</a></li>
+<li><a href="https://trinkle23897.github.io/learning-beyond-gradients/">Learning Beyond Gradients - trinkle23897.github.io</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#model-quantization`, `#llm-inference`, `#consumer-gpus`, `#open-source-ai`, `#gguf`
+**Tags**: `#machine-translation`, `#program-synthesis`, `#knowledge-distillation`, `#symbolic-ai`, `#llm-research`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Ant Group's Agent-Venus computer-use agents land in 125B and 35B open weights](https://x.com/Dejavufs/status/2138497518535143691) ⭐️ 5.0/10
+### [X post claims AI video models need far less VRAM than LLMs](https://x.com/lxfater/status/2138513740303884385) ⭐️ 5.0/10
 
-A post summarizing Ant Group's Venus team release describes two open-weight computer-use agent models published on December 23: Agent-Venus-125BA6B \(125B total parameters, 6B active\) and Agent-Venus-35BA3B \(35B total, 3B active\), both of which can call tools and work with files, browsers, and desktop applications. The two carry different licenses — Apache 2.0 for the 35B model and the Qwen Community License for the 125B model — a distinction the author flags explicitly for anyone planning commercial use. The author's own caveats are that the 35B weights alone occupy roughly 113.7GB, that the official vLLM example is not end-to-end GPU-verified, and that all benchmark figures are vendor claims he has not reproduced himself.
+A post by @lxfater argues that AI video generation is far less constrained by GPU memory than text LLM inference, citing two open-source examples: h3-ncnn-vulkan running the 128GB MiniMax-H3 video model at, per the project's official estimate table, under 3GB of VRAM for a 5-second 480P clip with stereo audio on any Vulkan-capable GPU, and AtomicChat's 3-bit quantization of the 482B-parameter MAGI-2 video model peaking at 7.8GB on a 12GB RTX 5070 while producing a video with stereo audio in 11 minutes. The post's explanation is that autoregressive text decoding re-reads the weights for every token and is therefore limited by memory bandwidth, whereas video models compute tens of thousands of patches per step and reuse loaded weights, making them compute-bound. That difference, the post argues, is why weights can be streamed from system memory and disk in blocks and why small-VRAM setups can still render video. The post supplies no links, benchmarks or methodology, so its specific figures are the author's secondhand assertions rather than verified measurements.
 
-twitter · Dejavufs · Dec 31, 04:48
+twitter · lxfater · Dec 31, 05:53
 
-**「Background」** Computer-use agents are models that operate a machine the way a person would — clicking, typing, running commands — rather than only returning text, which is why scope limits and tool access are the central safety concerns. Agent-Venus is published by Ant Group's Venus team as a family of multimodal agents that use tools, work in terminals, search the web, and operate desktop apps \(tool-2-3\). Both variants are mixture-of-experts models, so the quoted active-parameter counts \(6B and 3B\) describe per-token compute while the full 125B/35B weights still have to be stored; the Hugging Face card for the 35B model includes a vLLM serving example using BF16 weights and a 256K context window \(tool-2-1\).
-
-**「What it means in practice」** For teams considering self-hosting, the binding constraints are memory and licensing rather than capability: at roughly 113.7GB for the 35B weights, even the smaller model needs quantization or a rented multi-GPU instance, and only the 35B variant is Apache 2.0. Anyone trying to reproduce the reported scores should also account for the fact that computer-use results depend heavily on the evaluation harness — OSWorld now ships an "OSWorld-Verified" variant that fixed community-reported examples and updated its benchmark results — so vendor-reported numbers should be checked against a verified setup before being treated as comparable.
+**「What the cited projects document」** The projects behind the post's numbers do exist and document low-VRAM operation: coverage of h3-ncnn-vulkan describes it as running MiniMax H3 video and stereo audio on any Vulkan GPU without CUDA or PyTorch, with Apache-2.0 builds for Linux, macOS and Windows starting from 3.5 GB of VRAM — a floor slightly above the post's "under 3GB" figure — and the project repository confirms the Vulkan pipeline, the base MiniMax H3 model and 24 fps output with generated stereo audio. AtomicChat's MAGI-2-W3A8 model card reports its 3-bit W3A8 quantization of Sand AI's MAGI-2 rendering one video with stereo audio on a 12GB RTX 5070 in 11m 23s at 7.80 GiB peak GPU use, while also drawing 27.12 GB of system memory during the graph and 46.63 GB during setup with file caching. Sand AI released MAGI-2, a 482B audio-video model, as open weights on December 28, 2026, with official local-run guidance of 8 GPUs at roughly 240GB of memory and about 1TB of disk.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B">inclusionAI/ Agent - Venus -35BA 3 B · Hugging Face</a></li>
-<li><a href="https://www.inclusion-ai.org/Agent-Venus/">Agent - Venus — Venus Team, Ant Group</a></li>
-<li><a href="https://osworld-v1.xlang.ai/?ref=ai-360.online">OSWorld : Benchmarking Multimodal Agents for Open-Ended Tasks...</a></li>
+<li><a href="https://github.com/nihui/h3-ncnn-vulkan/blob/master/">MiniMax-H3 ncnn Vulkan - GitHub</a></li>
+<li><a href="https://comfyui-wiki.com/en/news/2026-12-01-h3-ncnn-vulkan">MiniMax H3 on Any Vulkan GPU: No CUDA, No PyTorch, No Python</a></li>
+<li><a href="https://huggingface.co/AtomicChat/MAGI-2-W3A8">AtomicChat/MAGI-2-W3A8 · Hugging Face</a></li>
+<li><a href="https://cldnavi.com/en/blog/magi-2-open-weights-guide-2026/">MAGI-2 Complete Guide (2026): A 482B Audio-Video Model Goes ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#ai-agents`, `#open-source-models`, `#computer-use`, `#model-release`, `#self-hosting`
+**Tags**: `#ai-video-generation`, `#model-quantization`, `#gpu-memory`, `#inference-optimization`, `#open-source-ai`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Developer reports local MiniMax H3 video generation times on Apple Silicon and RTX 2070](https://x.com/ishinao/status/2138493185966133758) ⭐️ 5.0/10
+### [YiMu v1 open weights: text-directed real-time talking avatars](https://x.com/UPD000/status/2138512444918046953) ⭐️ 5.0/10
 
-Developer @ishinao published a 51.5-second short video built with local tools, generating each shot with MiniMax H3 running through Phosphene 5.2.35 \(Compact Fast\) rather than a hosted service. The post gives concrete timings for a single ~5.17-second clip at 448×768 and 24fps: about 9.5 minutes on an M1 Max Mac Studio \(32GB\) and about 17 minutes on an M4 MacBook \(32GB\), with the two machines generating shots in parallel so that the first 10 shots were ready in a little over an hour and the finished piece — including extra shots, fixes, audio, subtitles and editing — took roughly 2.5 hours from concept. Opening frames came from OpenAI's image API and audio from Qwen3-TTS, both local, with editing done in Palmier Pro. An attempt to use an older HP OMEN 15 laptop \(Core i7-9750H, RTX 2070 Max-Q with 8GB VRAM, 16GB RAM\) via the H3 Vulkan build did run, but a 1.625-second clip at 256×448 took 22 minutes 26 seconds, which the author attributes to heavy SSD offload under memory pressure. These are one person's measurements with no stated methodology, quality comparison, or explanation of the hardware differences.
+YiMu v1 has been released with open weights as a 4.15 GB LoRA that sits on top of MiniMax-H3 Ref2VA, letting one reference photo set the person and scene and a 15-second voice sample set the timbre, while text instructions direct dialogue, pauses, gestures and scene changes in order. According to the post, each instruction covers 17 frames, every audio-video chunk is generated in four steps with the Pika H3 Flex LoRA loaded alongside, and output is 1344x768 at 24 fps with 32 kHz stereo audio; the author claims it covers photorealistic people and stylized characters, full-body motion such as leaning forward or standing up, object interaction like picking up a mug, and mid-stream scene edits such as changing a jacket color. The setup is heavy: with the MiniMax-H3 base and the Pika LoRA the checkpoints need roughly 140 GiB of disk on Linux with Python 3.12 and a CUDA 12.6 NVIDIA driver. The weights follow the MiniMax H3 Community License, which excludes the EU, the UK, South Korea and the US, and the post supplies no benchmarks or measured latency figures to back the real-time claim.
 
-twitter · ishinao · Dec 31, 04:31
+twitter · UPD000 · Dec 31, 05:47
 
-**「Background on MiniMax H3」** MiniMax H3 is described by MiniMax and its hosting partners as an open-weights, general-purpose omni-modal model that takes text, image, video and audio in a single context and can generate video with native stereo audio at resolutions up to 2K and durations up to 15 seconds. Because the weights are open, the model can be run on personal machines — which is what makes the author's local-only workflow possible in the first place.
+**「Base model and reported results」** YiMu v1 is an adapter rather than a standalone model: its Hugging Face repository describes it as a 4.15 GB LoRA for MiniMax-H3 Ref2VA, matching the post's description of directing what the avatar says, when it pauses, how it moves and interacts with objects, and how the scene changes over time. The project page reports 78.98 for instruction following, 2.42 points above MiniMax-H3, but MiniMax-H3 scored higher on temporal grounding, 60.49 versus 46.17 for YiMu, indicating a trade-off between following instructions and starting actions at their scheduled times.
 
-**「What it means for people running this locally」** The practical constraint reported here is memory rather than whether the model runs at all: the 8GB-VRAM RTX 2070 laptop completed the Vulkan build but spent most of its time offloading to SSD, while two 32GB Apple Silicon machines produced clips in parallel at roughly 9.5 and 17 minutes per shot. That lines up with how local H3 documentation is now organized — setup guides for ComfyUI focus specifically on VRAM and system RAM requirements, including GGUF, AMD and Apple Silicon configurations — so anyone planning a local pipeline should budget for memory capacity and offload behavior before expecting usable throughput.
+**「Licensing limits who can deploy it」** For many teams the binding constraint is licensing rather than disk space: the MiniMax H3 Community License defines an Applicable Territory that explicitly excludes the United States, the European Union, the United Kingdom and South Korea, and it is not an Apache 2.0 or MIT grant. Reporting on the agreement says it took effect on August 2, 2026. Developers in those four regions therefore need separate authorization before running YiMu v1 or the MiniMax-H3 base it depends on.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/MiniMaxAI/MiniMax-H3">MiniMaxAI/ MiniMax - H 3 · Hugging Face</a></li>
-<li><a href="https://fal.ai/minimax-h3">MiniMax H 3 - Open - Weights General -Purpose Multimodal Video Model</a></li>
-<li><a href="https://kingy.ai/ai/ai-guides/minimax-h3-comfyui-local-guide/">MiniMax H 3 ComfyUI Guide: Setup, VRAM , Workflows &amp; Fixes</a></li>
+<li><a href="https://huggingface.co/YiMu-VidGen/YiMu-v1">YiMu -VidGen/ YiMu - v 1 · Hugging Face</a></li>
+<li><a href="https://yimu-vidgen.github.io/">YiMu : Direct Your Avatar in Real Time with Versatile Control</a></li>
+<li><a href="https://minimaxh3.co/open-source/license">MiniMax H3 License Explained: Commercial Use &amp; Restrictions</a></li>
+<li><a href="https://www.techtimes.com/articles/322904/20260804/minimax-h3-open-weights-exclude-us-eu-uk-korea-local-deployment.htm">MiniMax H3 Open Weights Exclude US, EU, UK, and Korea From ...</a></li>
+<li><a href="https://minimax-h3.wiki/local/minimax-h3-license/">MiniMax H3 license for local deployment</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#video-generation`, `#local-inference`, `#apple-silicon`, `#benchmarks`, `#ai-tooling`
+**Tags**: `#generative-ai`, `#video-generation`, `#open-weights`, `#real-time-inference`, `#avatars`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Latent Space Programming: LLM rewrites a video model's latents mid-generation](https://x.com/h_a_t_a_r_a_k_e/status/2138488417935864226) ⭐️ 5.0/10
+### [Unsloth adds Creative Studio desktop app for local image, video and audio generation](https://x.com/OLDPANN/status/2138511401841033353) ⭐️ 5.0/10
 
-A Japanese-language post summarizes a 3-minute-44-second explainer video on "Latent Space Programming" \(LSP\), a method attributed to Deepak Pathak and colleagues at Carnegie Mellon University in which a separate LLM reads and writes a generative model's latent states through code while generation is underway, adjusting camera motion, lighting, and object trajectories rather than pixels directly. The research team states that applying LSP to the MiniMax H3 video model raised its Physics-IQ Verified score from 39.8% to 64.9%, ahead of previous best results, with no retraining and no changes to model weights. The post also lists example applications — altering the physics of a filmed scene, turning a photo into an interactable world, audio editing, and steering protein folding — and frames LSP as a general-purpose idea usable with specialized models. It flags the limits explicitly: the numbers are currently the team's own claims, the paper is only slated for upcoming release, no third-party reproduction has been published, and inserting an LLM into the generation loop adds cost and latency.
+Unsloth's v0.1.944-beta release introduces Creative Studio, a free desktop app for Mac, Windows and Linux that runs image generation, video with sound, TTS, voice cloning, music stem splitting and local chat offline in a single program, with installers of roughly 28.8 MB for Windows x64 and 29.1 MB for the macOS dmg. The most practical change is that new Windows and Linux installs no longer bundle PyTorch: chat, images, video and audio run on GGUF models out of the box, and PyTorch is only downloaded if you click Train for LoRAs, saving 1–2 GB. Models cited include MiniMax-H3, FLUX 3, Qwen-Image-2.1, LTX-2.5, Kokoro, PocketTTS and Qwen3-TTS voice cloning from about 10 seconds of audio, with the core licensed Apache-2.0 and the desktop/UI AGPL-3.0. The headline speedups — Qwen4 decode over 10% faster, small safetensors 2.5–12× faster on an RTX 5090 on Windows, Wan 2.2 5B up to 1.4× on two 16 GB NVIDIA GPUs, and Krea-2-Turbo dropping from 32–55 seconds to about 15 seconds on a 16 GB RX 9060 XT on Linux — are vendor-reported figures with no published benchmark methodology, and the release is still beta.
 
-twitter · h\_a\_t\_a\_r\_a\_k\_e · Dec 31, 04:12
+twitter · OLDPANN · Dec 31, 05:43
 
-**「Background」** The prerequisite idea is treating the intermediate representations a model computes during generation as "latent states" that can be programmed rather than treated as fixed internal plumbing. The project page for Latent Space Programming lists the authors as Shantanu Jaiswal, Anurag Bagchi, Martial Hebert, and Deepak Pathak, and depicts an LLM writing programs against those latent states while the generative model produces output and feedback flows back.
+**「Background」** Unsloth is an open-source project for running and training LLMs and diffusion models, offered in three forms: the Unsloth Desktop app, the Unsloth Studio web UI, and the code-based Unsloth Core \(tool-2-2\); its Creative Studio page describes the app as free, open-source and running on your own computer \(tool-2-1\). Earlier betas in the same series have shipped incremental desktop fixes — v0.1.924-beta restored smooth chat scrolling on Linux with NVIDIA driver 590 and newer under X11, and made the Linux installer install ROCm torch instead of CPU torch for the RX 9060 XT \(tool-2-3\).
 
-**「What to watch」** Anyone comparing the reported 64.9% against Physics-IQ Verified rankings should note that leaderboard aggregators collect best scores per model from every source, including labs' own numbers and claims, and that labs pick their own evaluation settings — so a self-reported figure can outrank an independent run of the same model. Until the paper and a reproduction appear, the result should be treated as a vendor-style claim, and teams considering the approach also have to weigh the added cost and latency of running an LLM inside the generation loop.
+**「What it means for users」** For anyone consolidating local generative tooling, the on-demand PyTorch install means a fresh Windows or Linux machine starts far lighter, but LoRA training now requires a separate 1–2 GB download before it can run, and GGUF-first defaults mean existing PyTorch-format workflows are not the out-of-the-box path. The speedup figures are the project's own claims, repeated in its release notes rather than independently measured \(tool-3-1\), so users should benchmark on their own hardware before switching; the same releases page lists further AMD work, including Krea-2 INT8 reloads up to 14 seconds faster on AMD Strix Halo and more reliable GPU memory detection with better recovery when multi-GPU setups run out of memory \(tool-3-3\).
 
-**Tags**: `#generative-models`, `#video-generation`, `#interpretability`, `#research-digest`, `#unverified-claims`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://unsloth.ai/creative">Unsloth Creative Studio</a></li>
+<li><a href="https://github.com/unslothai/unsloth">GitHub - unslothai/ unsloth : Run and train LLMs and diffusion models...</a></li>
+<li><a href="https://whatsnew.fyi/product/unsloth/releases/v0.1.924-beta">unsloth v 0 . 1 .924- beta release notes · What&#x27;s New</a></li>
+<li><a href="https://newreleases.io/project/github/unslothai/unsloth/release/v0.1.944-beta">unslothai/unsloth v0.1.944-beta on GitHub - NewReleases.io</a></li>
+<li><a href="https://github.com/unslothai/unsloth/releases">Releases · unslothai/unsloth · GitHub</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#open-source`, `#generative-ai`, `#local-inference`, `#release-announcement`, `#ai-tooling`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [BLACKBOX AI claims CPU-only WeightGuard-4B scans and heals model-weight backdoors](https://x.com/HBDS791095/status/2138246088486449638) ⭐️ 5.0/10
+### [Qwen-Audio-4-ASR tops Artificial Analysis ASR ranking by 0.01 points](https://x.com/Starmanwhoo/status/2138518357481787842) ⭐️ 4.0/10
 
-A post on X says BLACKBOX AI published BLACKBOX-WeightGuard-4B on Hugging Face under an Apache-2.0 license: a 4B model built on Qwen3-4B-Instruct-2507 that, per the post, runs on CPU alone and inspects weight matrices for hidden backdoors, removes trigger directions from poisoned LoRAs without retraining, and hardens weights against abliteration. The post relays figures from the vendor's own model card — 1.3-second detection, 0.46-second "heal", jailbreak success falling from 30.35% to 0.32% after white-box abliteration with MMLU-Pro moving from 50.0% to 50.5% and MBPP holding at 83.0%, plus 100% trojan recall \(42/42\) and 0.00% false positives \(0/39\) on an 81-model test set and 0.9621 macro AUROC across 1,224 unseen attack families in PADBench. It also claims CI integration through exit codes, GitHub Code Scanning SARIF v2.1.0 reports and OWASP CycloneDX v1.6 ML-BOM output. None of these numbers are independently verified: the post is promotional in tone, truncated mid-sentence, and provides no reproduction details, so the claims should be read as vendor-reported rather than measured.
+A post about Alibaba's Qwen-Audio-4-ASR claims the model ranks first on Artificial Analysis's speech-to-text leaderboard with a 1.58% word error rate, and the accompanying Chinese text specifies that the margin over Seed ASR 2.5 is just 0.01 percentage points \(1.58% versus 1.59%\). The same post reports that for one hour of English audio Qwen finished in roughly 94 seconds against about 128 seconds for Seed, a figure converted from a chart's speed multipliers, and stresses that this is a non-streaming test that cannot be used to estimate real-time captioning latency. It also notes that Alibaba shipped Qwen-Image and Qwen-Audio a day apart. No model card, dataset breakdown, licensing terms, or availability details are provided.
 
-twitter · HBDS791095 · Dec 30, 12:09
+twitter · Starmanwhoo · Dec 31, 06:11
 
-**「Background」** Inspecting model weights directly is an established response to supply-chain risk in open model distribution: practitioners have compared every tensor of a downloaded checkpoint against the official base it claims to derive from in order to spot backdoors, measuring per-tensor change \(tool-1-2\). Poisoned checkpoints are also openly hosted — Hugging Face carries models explicitly presented as trojaned Qwen variants, such as WWTCyberLab/trojan-qwen-4b \(tool-1-1\). What the announcement adds, if the claims hold, is packaging that inspection as a CPU-only scanner plus a no-retraining repair step for LoRAs.
+**「Background」** Artificial Analysis's non-streaming speech-to-text leaderboard ranks systems by a Word Error Rate Index \(AA-WER v2.2\) that blends three datasets — AA-AgentTalk at 50%, VoxPopuli-Cleaned-AA at 25%, and Earnings22-Cleaned-AA at 25% — where a lower percentage is better. A third-party write-up on the release describes Qwen-Audio-4-ASR as supporting 153 languages with 42.2% fewer errors than the prior version, a claim the post itself does not substantiate.
 
-**「Why it matters」** The claimed abliteration hardening is scoped to a single base model, while uncensored derivatives of Qwen3-4B-Instruct-2507 are already widely distributed — including an abliterated build on Ollama \(tool-3-2\) and uncensored Qwen3-4B-2507-Instruct variants on Hugging Face \(tool-3-1\) — and the Heretic tool can apply refusal removal to arbitrary models \(tool-3-3\). Teams that gate model imports on the tool's SARIF and CycloneDX ML-BOM output would therefore be covering one specific checkpoint rather than the broader ecosystem of fine-tunes and LoRAs, and should treat the reported detection and repair figures as unverified until reproduced independently.
+**「Impact」** For teams selecting a batch transcription model, the leaderboard gap is effectively a tie at 1.58% versus 1.59%, so the post's throughput comparison — roughly 94 seconds versus 128 seconds for an hour of English audio — is the more practical differentiator, even though it comes from the poster's own reading of a chart rather than from Artificial Analysis. Because the measurement is non-streaming, neither the word error rate nor the transcription time supports decisions about live captioning or real-time subtitle latency, and the post offers no licensing or availability information to act on.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/WWTCyberLab/trojan-qwen-4b">WWTCyberLab/trojan-qwen- 4 b · Hugging Face</a></li>
-<li><a href="https://agentspulse.github.io/tutorials/llm-backdoor-detection/">LLM Backdoor Detection : Lessons From a Poisoned... | AgentsPulse</a></li>
-<li><a href="https://huggingface.co/DreamFast/Qwen3-4B-2507-Instruct-Uncensored-HauhauCS-Aggressive-Safetensor-Benchmark">DreamFast/ Qwen 3 - 4 B - 2507 - Instruct -Uncensored...</a></li>
-<li><a href="https://ollama.com/richardyoung/qwen3-4b-instruct-2507-abliterated">richardyoung/ qwen 3 - 4 b - instruct - 2507 -abliterated</a></li>
-<li><a href="https://github.com/rebrma/heretic-jailbreak">GitHub - rebrma/heretic- jailbreak : Fully automatic censorship removal...</a></li>
+<li><a href="https://artificialanalysis.ai/speech-to-text/non-streaming">Speech to Text ( ASR ) Providers Leaderboard ... | Artificial Analysis</a></li>
+<li><a href="https://neuroservicesnews.ru/post/alibaba-qwen-audio-4-sintez-rechi-live-asr-obzor-ceny-dostup">Qwen - Audio - 4 от Alibaba: TTS, Live и ASR — обзор · Нейроньюс</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#ai-security`, `#model-supply-chain`, `#open-source`, `#llm-fine-tuning`, `#devops-tooling`
+**Tags**: `#speech-recognition`, `#alibaba-qwen`, `#model-releases`, `#benchmarks`, `#ai-industry`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Unverified post: China Telecom's AI unit open-sources Xing4.1-Flash, a 285B Ascend-trained MoE](https://x.com/SmartNFC/status/2138496586472935539) ⭐️ 4.0/10
+### [FreeVideo claims local MiniMax H3 video generation on 8GB VRAM](https://x.com/0xLorne94/status/2138515433812549684) ⭐️ 4.0/10
 
-A post on X says China Telecom's AI unit released Xing4.1-Flash under Apache 2.0, describing a 285-billion-parameter mixture-of-experts model with 17B active parameters, trained on 8,192 Huawei Ascend 910C accelerators using the MindSpore framework, with native 1M-token context. It also reports a score of 65.6 on SWE-Bench ProMax against 45 for a DeepSeek-V4.1-Flash-1017 baseline. The supplied material is a single tweet with no repository link, model card, license file, or benchmark methodology attached, so the parameter counts, accelerator count, and benchmark comparison remain unverified claims rather than confirmed release details.
+A post promoting FreeVideo says the Apache 2.0-licensed tool runs MiniMax H3 on a personal machine with a minimum of 8GB VRAM and 16GB RAM, generating video with audio from text or from a photo used as the opening frame, and producing one video per prompt line for batch runs. It also says FreeVideo can be driven by Claude Code or Codex: given a prompt such as "a puppy sees the ocean for the first time," the agent writes a story, draws reference images, generates individual shots and stitches them into a short film, with video, audio and subtitles editable on a timeline. Windows and Linux require an RTX 30-series or newer NVIDIA GPU, Mac support is limited to Apple silicon, installers exist for both, and the first generation downloads the model. The post cites 6,000+ GitHub stars; the memory figures, star count and workflow claims come from a promotional post and are not independently verified here.
 
-twitter · SmartNFC · Dec 31, 04:44
+twitter · 0xLorne94 · Dec 31, 05:59
 
-**「Background」** The release follows an earlier Xing 4.1-Preview from China Telecom's Xingchen AGI Lab, described as a reported 285-billion-parameter sparse MoE trained on Huawei Ascend 910C accelerators with native 1M context and Apache-2.0 licensing \(tool-2-1, tool-2-3\). The Flash model's Hugging Face listing under XingChen-AGI corroborates the core specifications in the post: 8,192 Ascend 910C chips, the MindSpore training framework, 285B total parameters with 17B activated per token, native 1M context, and a stated focus on agentic coding and long-horizon agent tasks \(tool-2-2\).
+**「Background」** FreeVideo is an open-source project from FlashML-org that advertises creating videos with sound from text, pictures and reference clips on a canvas, running MiniMax H3 with as little as 8GB of VRAM and 16GB of RAM while adapting to available hardware automatically \(tool-1-1\). Third-party coverage dated October 8, 2026 described it as an open-source app from FlashML-org that runs the MiniMax H3 text-and-image-to-video model with audio locally, starting at 8GB VRAM and 16GB RAM \(tool-1-2\). A separate GitHub project page for FreeVideo-MiniMax-H3 describes the engine as built on OpenVDN's 8-step VDN-H3 model with Video DeltaNet hybrid attention, coordinating VRAM, system memory and disk by adjusting weight placement, compute precision and attention kernels to the hardware \(tool-1-3\).
 
-**「What teams should check before relying on the numbers」** The model card states that SWE-Bench ProMax results were produced with the mini-swe-agent 2.4.6 harness at max\_turns=300 and a 200K context window, and that all scores are internal evaluation results rather than entries on an external leaderboard \(tool-3-1\). That means the 65.6 figure is self-reported and was measured at a 200K context window rather than the native 1M context the release advertises, so teams considering the model for agentic coding work should reproduce the result on their own harness before treating it as a comparison point against other open-weight models.
+**「Licensing, not hardware, is the constraint」** The practical question for anyone considering local generation is licensing rather than GPU capacity: MiniMax released Hailuo 3's weights openly on August 3, 2026, but under a license that reportedly excludes local deployment in the US, EU, UK and South Korea \(tool-3-2\). H3 is also the model running inside MiniMax's consumer Hailuo AI app \(tool-3-1\), so users in those regions who want to swap credit-based hosted generation for a local tool should check the model's license terms before relying on a wrapper such as FreeVideo.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.nexusai-tech.com/ai-insights/china-telecom-xing4-1-ascend-910c-preview">Xing 4 . 1 -Preview Trained on Ascend 910 C : Implications for Chips...</a></li>
-<li><a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">XingChen-AGI/ Xing 4 . 1 - Flash · Hugging Face</a></li>
-<li><a href="https://getaibook.com/news/china-telecom-xing4-1-preview-285b-ascend-910c-open-weights/">China Telecom open - sources Xing 4 . 1 -Preview: a 285 B model...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source-ai`, `#model-release`, `#china-ai-ecosystem`, `#ai-hardware`, `#llm-benchmarks`
+**Tags**: `#video generation`, `#open source`, `#local inference`, `#AI tooling`, `#consumer hardware`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [Roundup: reported Oracle–Broadcom loan for OpenAI chips; Qwen ships image and audio models](https://x.com/ChaiWithAi/status/2138494782255280571) ⭐️ 4.0/10
+### [Ry: single-file coding agent for macOS, Linux and WSL](https://x.com/OharaNiko/status/2138512286524314029) ⭐️ 4.0/10
 
-This social-media digest aggregates several December 29–30 items, headlined by The Information's report that Oracle arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom "Jalapeño" inference chips, in a structure that could leave Oracle owning the hardware and leasing it back to OpenAI. The post notes that Oracle and Broadcom filings do disclose matching $15.7 billion supplier-loan terms drawable through March 29, 2029 at a fixed 5.5% with nothing drawn as of November 30, but that neither filing names the counterparty or the chips, Reuters could not verify the report, and none of the three companies has confirmed it. It also covers Alibaba's December 30 release of Qwen-Image-3.5 and Qwen-Audio-4 as hosted APIs with no open weights announced, and a Reuters report citing a source familiar with the matter that Anthropic detected and foiled break-in attempts around the time of the Google Gemini code theft, with no indication anything was stolen. Shorter entries cover Moonshot's Kimi Life Sciences plugin, Xiaomi-Robotics-2, and ByteDance SeedWorld 1.0 Preview, with the post explicitly flagging most performance and language-coverage figures as vendor-reported rather than independently reproduced.
+A post by @OharaNiko describes Ry, a coding agent distributed as a single file that needs no Node.js installation and runs on macOS, Linux and WSL after being built with one command. It can be pointed at Codex, MiniMax or OpenRouter as its model backend, and can also take a git diff as input for read-only code review. The post is a summary of the project's own documentation with an outbound link, and it gives no version, license, benchmark or adoption data, so the claims are unverified.
 
-twitter · ChaiWithAi · Dec 31, 04:37
+twitter · OharaNiko · Dec 31, 05:47
 
-**「Where Qwen-Image-3.5 fits」** Qwen-Image-3.5 is not a new product line: QwenCloud's model page describes it as a unified model for image generation and editing supporting text-to-image and image-to-image workflows that, compared with its predecessor, delivers faster inference and improved visual consistency. Alibaba's Qwen catalog is tracked as separate Qwen-Image and Qwen-Audio families, so the two December 30 releases extend existing model lines rather than introducing new ones.
+**「Background」** Ry's pluggable backends follow a pattern already common in terminal coding agents: OpenAI's Codex CLI is an open-source local coding agent that runs in the terminal and supports multiple model providers, including OpenRouter's unified API with provider failover. Against Node-based CLI tooling that requires installing packages, a single-file build removes that setup step, though the post supplies no detail on how Ry is packaged or distributed.
 
-**「Credential-based intrusions, not model flaws」** The Anthropic item only makes sense alongside Google's disclosure that an attacker used an employee credential to reach a standalone cloud testing environment hosting Gemini models and steal code. Reporting from the same period indicates this is not isolated: Mistral AI had its own security incident in November, and in September Anthropic said it found an attacker targeting multiple AI companies in an unsuccessful attempt to access prerelease models. The common thread in the reported cases is access to isolated test and staging environments through compromised or misused credentials rather than any flaw in the models themselves, which is the exposure organizations hosting weights or prerelease artifacts should be checking.
+**「Practical constraint」** The two limitations the post itself flags — network calls made through the system curl that ignore proxy settings, and no sandbox isolation — make Ry a poor fit for machines behind mandatory proxies or for repositories containing credentials; the author explicitly advises against pointing it at repos with keys or that you do not trust.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://newaimodels.org/organizations/alibaba">Alibaba Qwen AI Model Release History (80 Entries)</a></li>
-<li><a href="https://www.qwencloud.com/models/qwen-image-3.5?region=ap-southeast-1">Qwen - Image - 3 . 5 - QwenCloud</a></li>
-<li><a href="https://www.breitbart.com/tech/2026/12/30/google-says-hacker-stole-gemini-ai-code-in-cloud-breach/">Google Says Hacker Stole Gemini AI Code in Cloud Breach</a></li>
-<li><a href="https://appleinsider.com/articles/26/12/29/google-gemini-models-stolen-in-major-ai-code-breach">Google Gemini models stolen in major AI code breach</a></li>
+<li><a href="https://openrouter.ai/docs/cookbook/coding-agents/codex-cli">Codex CLI Integration - OpenRouter</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#ai-industry`, `#ai-hardware`, `#model-releases`, `#ai-security`, `#news-roundup`
+**Tags**: `#AI coding agents`, `#developer tools`, `#open source`, `#CLI tooling`, `#security`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [Tweet pitches router ranking 83 abliterated models by multi-turn loop rate](https://x.com/zjohnny_sp/status/2138266574670921858) ⭐️ 4.0/10
+### [Report: Alibaba's HappyWan undercuts Seedance on price; Seedance 3.0 planned](https://x.com/xtralite_ai/status/2138510342569226408) ⭐️ 4.0/10
 
-A post from the account @zjohnny\_sp promotes an OpenAI-compatible router that serves 83 abliterated \(refusal-removed\) models and ranks them by a self-published score rather than by price, with "DeepSeek-RSI" at 62.4 as its top entry. The post says that model answered 75% of 36 "edgy" probes with zero hard-line refusals and, across five multi-turn tool tasks of 24 to 30 turns, completed 60% of them, ran out of turns on 40%, looped 0% and crashed 0% — against a 20% loop rate it attributes to Venice Uncensored. The described harness flags a loop when the same tool call repeats three times identically, and the post cites 7,970 abliterated models on Hugging Face in September against the 83 served, arguing that hosting and measuring the damage now matter more than the edit itself. Every quantitative figure is self-reported by the vendor being advertised, with no methodology, harness code, or independent corroboration supplied, and the post is truncated mid-sentence.
+A post relaying LatePost reporting says Alibaba's HappyWan is priced at RMB 1.2 per second for 1080p text-to-video generation — one-third of Seedance 2.5's public rate — and that ByteDance launched Seedance 2.6 ten days after HappyWan's release. The post's competitive claims rest on anonymous sourcing: a "ByteDance insider" said internal evaluations found HappyWan already outperformed Seedance 2.5 in certain scenarios, and the author adds that users at one video tool provider recently spent more credits on HappyWan than on Seedance 2.5. It frames the market's dividing line as cost per second for e-commerce advertisers and short-drama buyers rather than visual fidelity, while saying the Seedance team's stated priority is pushing capability to stay first rather than fighting a price war. Separately, and as an unshipped plan, LatePost is cited saying ByteDance aims to release a larger-parameter Seedance 3.0 around Chinese New Year 2027, with language and vision sharing one backbone, direct understanding of short prompts instead of a separate prompt-expansion model, and chat-based iterative editing after generation.
 
-twitter · zjohnny\_sp · Dec 30, 13:30
+twitter · xtralite\_ai · Dec 31, 05:39
 
-**「Background」** Abliterated models are open models whose refusal behavior has been edited out — the post itself calls the edit "cheap to remove" — and community versions of them are commonly distributed through OpenAI-compatible routers and hosts such as Featherless, OpenRouter and NanoGPT \(tool-2-3\). Venice, named in the post as the comparison point, also sells its own uncensored models rather than only reselling others' \(tool-2-2\).
+**「Background」** HappyWan is a shipped product rather than an announcement: it has been available since December 7, 2026 on Alibaba Cloud Model Studio and Higgsfield, producing clips of 2 to 45 seconds at up to 1080p with native audio from text, start and end frames, or reference inputs, and can also edit or extend existing video. Alibaba Cloud's documentation describes it as a reference video generation model for text, image, and video inputs supporting up to 1080P and 45-second output, with published billing and rate limits.
 
-**「Why it matters for agent builders」** For teams routing agent workloads to uncensored models, the practical gap is that refusal-rate leaderboards say nothing about whether a model can sustain tool calls over many turns; the post's framing matches documented findings that chat-format safety and alignment benchmarks do not predict behavior on agentic tasks \(tool-3-2\) and that multi-turn tool-calling evaluation requires scenarios with tool inter-dependencies and temporal depth \(tool-3-1\). Because the loop-rate numbers here are vendor-reported and unverified, teams would need to run their own multi-turn harness before treating such a ranking as a selection criterion.
+**「Impact」** For buyers who purchase video generation by the second — e-commerce advertisers and short-drama producers — the reported RMB 1.2 per second 1080p rate against a Seedance 2.5 price roughly three times higher, combined with a ten-day competitive response, means per-second pricing and model versions are shifting on a weeks-long cadence rather than a stable annual cycle. The post also warns that US regulatory policies could sharply shrink the advanced compute available to Chinese companies overseas within months; reporting on tightened US AI export controls similarly suggests Chinese developers could face delays in advancing and rolling out new models.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://cms.orcarouter.ai/posts/uncensored-llm-api-providers-compared">Uncensored LLM API providers compared: prices and gates</a></li>
-<li><a href="https://brutal.ai/en/models/guides/uncensored-llm-api-providers-compared">Uncensored LLM API providers compared (2026) | Brutal AI</a></li>
-<li><a href="https://www.emergentmind.com/topics/multi-turn-tool-calling-llms">Multi - Turn Tool - Calling LLMs: Advances &amp; Challenges</a></li>
-<li><a href="https://www.guardml.io/posts/llm-alignment-2/">LLM Alignment Evaluation: Why Benchmarks Don&#x27;t Predict Safety</a></li>
+<li><a href="https://www.datacamp.com/blog/happy-wan">Happy Wan: Alibaba&#x27;s Video Model, Benchmarks, and Pricing</a></li>
+<li><a href="https://www.alibabacloud.com/help/en/model-studio/happywan">HappyWan reference video generation model - Alibaba Cloud</a></li>
+<li><a href="https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls">China warns of countermeasures if U . S . enacts Congress&#x27; AI export ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#abliteration`, `#llm-evaluation`, `#agentic-tool-calling`, `#model-serving`, `#uncensored-models`
+**Tags**: `#ai-video-generation`, `#competitive-landscape`, `#model-pricing`, `#china-ai-industry`, `#industry-analysis`
 
 ---
 
 <a id="item-tech-news-13"></a>
-### [4.2GB Q4\_0 checkpoint is not the full VRAM requirement for Qwen-Image-2.1 Omni v0.2](https://x.com/lemonDefi1/status/2138491691426275674) ⭐️ 4.0/10
+### [Claim: four DGX Sparks serve stock DeepSeek-V4.1-Flash-1214 at 1M-token context](https://x.com/bonellisystems/status/2138338031123787867) ⭐️ 4.0/10
 
-A post about the Qwen-Image-2.1-Uncensored-Omni-Quantized v0.2 release on Hugging Face stresses that the widely quoted 4.2GB figure applies only to the quantised main model file \(Q4\_0\), not to total runtime memory: the text encoder, VAE, intermediate tensors, and resolution or workflow settings all add further VRAM use, so a 4.2GB GPU should not be assumed to run the whole pipeline. The post says the release is built for ComfyUI and ships six ready-made workflows, and that the repository holds only the merged, quantised main weights, with users able to reuse the official Qwen-Image-2.1 text encoder and VAE instead of ChatR Labs' replacements. It also flags that those official components are provided under a non-commercial research licence, and cites a developer-reported 80.6 Omni-Eval score at eight generation steps versus the official 35-step baseline — a vendor evaluation claim, not an independently measured result. The post is a fragment of a longer thread and contains no benchmarks of its own.
+A post from @bonellisystems opens a seven-part thread describing a four-node NVIDIA DGX Spark cluster — 512 GiB of combined unified memory, wired as a switchless ConnectX-7 ring — that it says serves the stock DeepSeek-V4.1-Flash-1214 weights at 1M-token context entirely locally. The author states there is no fine-tuning, no LoRA, and no abliteration involved. Only the first post of the thread is available, and it contains no benchmarks, throughput or latency figures, software stack details, or methodology, so the serving claim is currently unverified.
 
-twitter · lemonDefi1 · Dec 31, 04:25
+twitter · bonellisystems · Dec 30, 18:14
 
-**「Background」** The ChatR Labs repository on Hugging Face hosts Qwen-Image-2.1-Uncensored-Omni-Quantized, with the original v0.1 release kept at the repository root and the newer Omni v0.2 files in a separate folder, including a Q4\_0 GGUF file of the main model. Quantising weights to roughly four bits shrinks the checkpoint file substantially, but a diffusion pipeline still loads a separate text encoder and VAE and allocates activation memory that scales with resolution, which is why file size and VRAM requirement diverge.
+**「Background」** DeepSeek-V4.1-Flash-1214 is an open-weight multimodal reasoning model released December 14, 2026, accepting image and text input with text output and a 1M-token context window. DeepSeek describes it as building on the earlier V4.1-Flash-1017 release, keeping comparable total output length while using parallel tool calling to reduce tool-call round trips and wait time. The 1M-token context is therefore a model-level specification, which is what makes the post's claim about running that full context across four DGX Spark nodes the relevant question.
 
-**「Licensing and setup implications」** The practical constraint for anyone assembling this pipeline is licensing rather than memory: because the official Qwen-Image-2.1 text encoder and VAE are non-commercial research components, a quantised checkpoint on Hugging Face does not make the complete stack commercially usable. That matches reporting that Qwen-Image-2.1 is the first model in the line listed on Hugging Face under a non-commercial licence, while the Qwen-Image-Edit models and Qwen-Image-2512 are listed under Apache 2.0 — so teams should verify each component's terms before commercial deployment, and size GPUs from the full pipeline rather than the checkpoint file.
+**「Impact」** The topology described is an officially documented one rather than a bespoke build: NVIDIA's DGX Spark HPC Developer Kit, announced at SC26, connects four DGX Sparks each directly to its two neighbors in a ring over ConnectX-7 with no network switch to buy or configure, and NVIDIA's own guidance covers scaling to eight nodes using ConnectX-7 RDMA over Converged Ethernet to fit larger models in memory and improve throughput. For anyone attempting a comparable local setup, that means the hardware configuration is reproducible without a switch, but the post supplies no throughput or latency numbers to compare against, so the 1M-token serving claim cannot be checked from the material given.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized">chatrlabs/ Qwen - Image - 2 . 1 - Uncensored - Omni - Quantized · Hugging ...</a></li>
-<li><a href="https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/tree/main/omni_v0.2">huggingface.co/chatrlabs/ Qwen - Image - 2 . 1 - Uncensored - Omni ...</a></li>
-<li><a href="https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized/blob/main/omni_v0.2/qwen-image-2.1-omni-v0.2-Q4_0.gguf">omni _ v 0 . 2 / qwen - image - 2 . 1 - omni - v 0 . 2 - Q 4 _ 0 .gguf...</a></li>
-<li><a href="https://www.thefrontier.dev/articles/qwen-image-2-1-research-licence">Qwen - Image - 2 . 1 moves Alibaba&#x27;s image model line to... | The Frontier</a></li>
+<li><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face</a></li>
+<li><a href="https://lmstudio.ai/models/deepseek-v4.1-flash-1214">DeepSeek V4.1 Flash 1214 - lmstudio.ai</a></li>
+<li><a href="https://whitepapers.openzeka.com/papers/dgx-spark-switchless-ring-tensor-parallel/">TP 4 Inference on a 4 × DGX Spark Cluster Without a Switch</a></li>
+<li><a href="https://developer.nvidia.com/blog/running-frontier-class-ai-models-across-8-nvidia-dgx-spark-nodes/">Running Frontier-Class AI Models Across 8 NVIDIA DGX Spark Nodes</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#ai-image-generation`, `#model-quantization`, `#comfyui`, `#gpu-memory`, `#open-source-release`
+**Tags**: `#local-llm-inference`, `#nvidia-dgx-spark`, `#gpu-clustering`, `#model-serving-infrastructure`, `#open-weight-models`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [Unverified post claims BLACKBOX AI open-sourced CPU-only backdoor scanner WeightGuard-4B](https://x.com/HBDS791095/status/2138246088486449638) ⭐️ 4.0/10
+
+An X post from @HBDS791095 claims BLACKBOX AI published "BLACKBOX-WeightGuard-4B" on Hugging Face under Apache-2.0, described as a CPU-only tool that inspects model weight matrices for hidden backdoors, removes trigger directions from poisoned LoRA adapters without retraining, and includes an abliteration-hardened variant based on Qwen3-4B-Instruct-2507. The post cites precise figures — 1.3-second detection, 0.46-second "heal", jailbreak success dropping from 30.35% to 0.32% while MMLU-Pro moves from 50.0% to 50.5% and MBPP holds at 83.0%, plus 100% backdoor recall \(42/42\) and 0.00% false positives \(0/39\) on an 81-model test set and 0.9621 Macro AUROC on 1,224 unknown attack families — but attributes none of them and links only to a t.co URL rather than a model card or repository. Nothing in the supplied evidence independently confirms the release or its benchmarks, so these should be treated as unverified claims until the model card, code, and evaluation harness can be checked.
+
+twitter · HBDS791095 · Dec 30, 12:09
+
+**「Background」** Weight-level inspection targets a gap in earlier backdoor research: work such as AEVA addressed black-box detection where the model is fully opaque and only its final output label is observable \(tool-1-3\). Abliteration is likewise an established community practice rather than a new idea, with adapters published on Hugging Face that remove a model's refusal direction from a base checkpoint \(tool-1-2\).
+
+**「Impact」** If the tool works as described, CPU-only weight screening plus SARIF v2.1.0 output would let teams scan third-party checkpoints and LoRA adapters inside GitHub Actions without GPUs or trigger-revealing test data — a workflow the research literature is pursuing independently: a February 2026 paper proposes static, weight-only detection over LoRA adapters because running models with test inputs is impractical for screening thousands of adapters whose triggers are unknown \(tool-3-2, tool-3-1\), building on the premise that backdoors concentrate singular values in the weight matrices \(tool-3-3\). Until the model card, code, and benchmark setup are published and reproducible, teams should not treat the quoted recall, false-positive, or AUROC numbers as grounds for gating model imports.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://huggingface.co/MachineElves/Qwen4-35B-A3B-abliteration-LoRA">MachineElves/Qwen4-35B-A3B- abliteration - LoRA · Hugging Face</a></li>
+<li><a href="https://arxiv.org/abs/2110.14880">[2110.14880] AEVA: Black - box Backdoor Detection Using...</a></li>
+<li><a href="https://arxiv.org/pdf/2602.15195">Weight space Detection of Backdoors in LoRA Adapters</a></li>
+<li><a href="https://arxiv.org/abs/2602.15195">Weight space Detection of Backdoors in LoRA Adapters</a></li>
+<li><a href="https://openreview.net/pdf?id=x1UDCd6Pjp">WEIGHT SPACE DETECTION OF BACKDOORS IN LORA ADAPTERS</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#ai-security`, `#model-supply-chain`, `#open-source-ai`, `#backdoor-detection`, `#mlops-ci-cd`
 
 ---
 {% endraw %}
