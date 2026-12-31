@@ -1,6 +1,6 @@
 theme: jekyll-theme-cayman
 title: AI News Daily
-description: "Horizon 每日日报 — X/Twitter 采集 + 本地模型精选，每天北京时间 15:30 发布"
+description: "Horizon 每日日报 — X/Twitter 采集 + 本地模型精选，每天北京时间 07:00 自动运行（前一天 23:00 UTC 触发），运行完成后发布"
 baseurl: "/ai_news_daily"
 markdown: kramdown
 future: true
