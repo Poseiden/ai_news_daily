@@ -11,521 +11,525 @@ lang: "zh"
 ---
 
 **科技新闻**
-1. [DECAF：让 AI 智能体用一个预算同时支付思考与行动](#item-tech-news-1) ⭐️ 7.0/10
-2. [autolith 0.82.2 被报忽略 429 的 Retry-After，重试阶梯放大限流](#item-tech-news-2) ⭐️ 6.0/10
-3. [NVIDIA Sol-Attn2：块级稀疏注意力加选择性 4-bit，视频去噪提速约 1.7 倍](#item-tech-news-3) ⭐️ 6.0/10
-4. [Malspark 报告：Hugging Face 上五个恶意 GGUF 模型藏 Windows 远控](#item-tech-news-4) ⭐️ 6.0/10
-5. [Warp 开源 Open Factory Spec：用 YAML 代码定义多 Agent 软件工厂](#item-tech-news-5) ⭐️ 6.0/10
-6. [实测称 ChatGPT 桌面端无视训练与统计开关上传本地代码 diff](#item-tech-news-6) ⭐️ 6.0/10
-7. [Atomic MICRO：583 KB 预测网络跳过 MoE 专家，自报 4090 解码提速约 51%](#item-tech-news-7) ⭐️ 5.0/10
-8. [StrayKeys：用反事实基准检验代理的凭据披露一致性](#item-tech-news-8) ⭐️ 5.0/10
-9. [Qwen Code v0.35.0：实验性 Swarm 面板并行管理多个编程 Agent](#item-tech-news-9) ⭐️ 5.0/10
-10. [H3-Character-Sheet-Designer：ComfyUI 节点为 H3 生成多角度角色设定图](#item-tech-news-10) ⭐️ 5.0/10
-11. [X 账号汇总八条 AI 新闻：Optimus Gen 3、哈德威格–纳尔森证明与 River-1-Base](#item-tech-news-11) ⭐️ 5.0/10
-12. [用 Orca 编排 Claude Code、Codex 与 Gemini：四个默认设置建议关掉](#item-tech-news-12) ⭐️ 5.0/10
-13. [MLX-Reason-CT：可在 Apple Silicon 本地运行的 CT 视觉语言模型](#item-tech-news-13) ⭐️ 4.0/10
-14. [转述型 AI 日报：Codex 遥测争议、Qwen-Audio-4 与 Grok 5 内测](#item-tech-news-14) ⭐️ 4.0/10
-15. [Unsloth Creative Studio：本地多模态生成与 GGUF 安全扫描](#item-tech-news-15) ⭐️ 4.0/10
-16. [开源项目 ai-pose-gallery-zh：AI 角色参考图库与合成工作台](#item-tech-news-16) ⭐️ 4.0/10
-17. [AI 动态汇总：Qwen-Audio-4 音频模型、Grok 5 内测与美两州新规生效](#item-tech-news-17) ⭐️ 4.0/10
-18. [Agnes 3.1 放出 BF16 权重：Flash 与 Pro 均为多模态 MoE](#item-tech-news-18) ⭐️ 4.0/10
-19. [Bakouch 推测 Muon 的 Newton-Schulz 正交化或致大模型死神经元](#item-tech-news-19) ⭐️ 4.0/10
-20. [本地四模型 WebGL 基准：推理档位与模板钳制导致零输出](#item-tech-news-20) ⭐️ 4.0/10
+1. [上海开源 GWM-Elysium-v1：16.6GB LoRA 让视频边播边改](#item-tech-news-1) ⭐️ 7.0/10
+2. [h3-ncnn-vulkan：Vulkan 移植让 MiniMax H3 在低显存显卡本地运行](#item-tech-news-2) ⭐️ 7.0/10
+3. [UNVEIL：从权重反推伪装，识别被改过的开源模型](#item-tech-news-3) ⭐️ 7.0/10
+4. [llama.cpp 分支为 Snapdragon X2 笔记本新增 Qwen4 低比特量化](#item-tech-news-4) ⭐️ 6.0/10
+5. [推文汇总主力模型 API 输出单价，最高相差 6.7 倍](#item-tech-news-5) ⭐️ 5.0/10
+6. [40 镜头 AI 像素 MV：四个角色与场景一致性修复](#item-tech-news-6) ⭐️ 5.0/10
+7. [davinci-resolve-mcp：让 Claude Code、Codex 操作 DaVinci Resolve](#item-tech-news-7) ⭐️ 5.0/10
+8. [Obscura 配 Claude Code/Codex 测本地页面的两个默认配置坑](#item-tech-news-8) ⭐️ 5.0/10
+9. [bsf-olmo-3-1025-7b：带块稀疏特征器的 7B OLMo-3 模型](#item-tech-news-9) ⭐️ 4.0/10
+10. [聚合账号推介 MLX-Reason-CT：可在 Apple Silicon 本地运行的 CT 视觉语言模型](#item-tech-news-10) ⭐️ 4.0/10
+11. [推文解读：大模型参数量的“零头”来自硬件对齐与词表](#item-tech-news-11) ⭐️ 4.0/10
+12. [Rattlesnake 中文视频：LLM 沙箱独立实现 Solana SIMD-0676 的实验](#item-tech-news-12) ⭐️ 4.0/10
+13. [开发者称本地 Qwen 32B 把批处理月成本从 620 美元降到 40 元](#item-tech-news-13) ⭐️ 4.0/10
+14. [Qwen-Image-3.5 发布：宣称百次编辑不失真，但仅 API 无权重](#item-tech-news-14) ⭐️ 4.0/10
+15. [PewDiePie 的 Ajax 本地模型：Qwen 3.5 9B 微调，GAIA 分数系自报](#item-tech-news-15) ⭐️ 4.0/10
+16. [推文称 CMU「潜空间编程」不改权重提升视频模型物理表现，来源待核实](#item-tech-news-16) ⭐️ 4.0/10
+17. [离线 14B 模型执行企业规则：自报 5 场景零违规](#item-tech-news-17) ⭐️ 4.0/10
+18. [Qwen Code v0.36.0 收紧只读命令审批与路径限制](#item-tech-news-18) ⭐️ 4.0/10
+19. [MiniMax H3 Studio：把 MiniMax H3 与 ComfyUI 封装成桌面视频工作台](#item-tech-news-19) ⭐️ 4.0/10
+20. [自测 4 模型本地基准：推理档位陷阱与消融方法](#item-tech-news-20) ⭐️ 4.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [DECAF：让 AI 智能体用一个预算同时支付思考与行动](https://x.com/itarutomy/status/2138842650589483433) ⭐️ 7.0/10
+### [上海开源 GWM-Elysium-v1：16.6GB LoRA 让视频边播边改](https://x.com/adeansjjjjjj/status/2138961030977835293) ⭐️ 7.0/10
 
-KAIST 与 Amazon 的作者提出 DECAF，让 AI 智能体用同一个预算钱包同时支付「思考」（用语言模型预演后续动作）和「行动」（真实工具调用）的开销，并在是否增加草稿、按成本调整的路径选择、何时重规划这三处做显式决策。作者报告在 5 个基准上比对照方法少花 15%–22% 的支出，其中 4 个成功率提高 0.8–3.0 个百分点、1 个持平；AppWorld 从 72.5% 升到 75.5%，支出减少 18%。评测条件较严格：各方法获得相同调参预算和最多 12 种配置，预演与进度检查等在线调用全部计费，不向方法提供标准答案或评分结果，并按开发集表现挑选每个基准上最强的对照方法。这些数字来自论文作者自述，且转述帖为二手社媒总结、在其余基准结果处被截断，未见独立复现。
+上海人工智能实验室开源了 GWM-Elysium-v1，核心是一个 16.6GB 的 LoRA 适配器，挂载在 MiniMax-H3 的 144GB 底座上，以 17 帧为一个 chunk、按 24fps 同时输出画面与 32kHz 立体声，并支持接入摄像头做实时编辑——用户看着画面下指令，下一帧即生效。项目页放了 60 多条演示，装好包后可在 CPU 上用一条 timeline 命令预览每条指令在哪一帧生效；但按帖子说法，完整渲染需要单张 H200 起步，参考批次约 97GiB 显存。许可方面，代码为 Apache-2.0，权重则沿用 MiniMax H3 社区许可，欧盟、英国、韩国、美国不在授权范围内。需要说明的是，上述参数与演示均来自单条社交媒体帖子，目前没有论文、基准测试或第三方复现可供核对。
 
-twitter · itarutomy · 1月1日 03:40
+twitter · adeansjjjjjj · 1月1日 11:30
 
-**「背景」** 智能体在真正调用工具之前，可以先用语言模型对「这样做会发生什么」做预演以减少失败，但预演本身也消耗 token；只设一个支出上限，并不能让智能体判断何时该停止寻找更便宜的步骤。DECAF 建立在此前方法 TAPE 的「计划图」之上——把多个草稿在相同状态处汇合，失败草稿中可用的部分仍可接到别的草稿上。把成本纳入工具规划此前已有探索，例如 CATP-LLM 通过一种工具规划语言和离线强化学习让大模型的工具规划具备成本意识，以改善计划质量。
+**「背景」** LoRA 是一种只训练少量附加权重、再挂载到大模型底座上的微调方式，因此 16.6GB 的适配器可以叠加在 144GB 的 MiniMax-H3 底座之上，而无需重新分发整个模型。项目页与 Hugging Face 仓库确认 GWM-Elysium-v1 已公开发布，官方将其描述为“智能体驱动的全流式世界模型”，在单一模型中统一七类生成、编辑、渲染与交互任务，输出实时 720p 视频并同步音频（tool-1-1、tool-1-2）；Hugging Face 页面的署名单位为 SII-OpenGWM Elysium Team（Shanghai Innovation Institute）（tool-1-2）。
 
-**「影响」** 对按 API 用量付费运行智能体的团队，最贴近实际的参考是编码场景的结果：在从 SWE-bench Verified 选取的 100 个任务上，把 DECAF 用作 Codex 的外层控制器，成功率从 50.0% 升到 56.0%、成本为 0.84 倍，而 TAPE 作控制器为 53.0%、1.08 倍。但作者自己指出更强的证据在支出削减一侧——5 个基准的成功率平均只差 1.38 个百分点，主比较没有配对的不确定性估计。落地前还需核对自己的成本预测器：给费用预测加入噪声后，AppWorld 的节省从 22% 缩到 14%；而支出上限也不能替代转账授权或对方确认，不可逆操作的失误与响应延迟仍未解决。
+**「影响」** 对准备实际部署的团队，许可是第一道硬门槛：MiniMax H3 社区许可（2026 年 8 月 2 日版）在“地域”定义中明确排除美国、欧盟、英国和韩国，这些地区的用户需先取得 MiniMax 的单独授权（tool-3-2、tool-3-3）。同时，开放权重并不等于可商用——商业权利由许可文件单独规定，可能限制地域、营收、托管或输出用途，落地前应逐条核对模型卡（tool-3-1）。硬件方面，按帖子给出的参数，完整渲染需要单张 H200 与约 97GiB 显存，个人开发者短期内只能使用 CPU 上的 timeline 预览功能。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://chatpaper.com/paper/84689">CATP- LLM : Empowering Large Language Models for Cost - Aware ...</a></li>
+<li><a href="https://opengwm.github.io/GWM-Elysium-v1/">GWM - Elysium - v 1 : Towards Agent-Driven World Models for...</a></li>
+<li><a href="https://huggingface.co/OpenGWM/GWM-Elysium-v1">OpenGWM/ GWM - Elysium - v 1 · Hugging Face</a></li>
+<li><a href="https://skewpeople.com/blog/open-weights-closed-licence-model-cards/">Open weights , closed licence : read the model card first — Skew Studios</a></li>
+<li><a href="https://aibestat.com/articles/minimax-h3-local/">MiniMax H 3 (Local Video Generation) — aibestat.com</a></li>
+<li><a href="https://sloptvnews.com/minimax-h3-open-weights-license-explained/">MiniMax H 3 &#x27;s free license excludes the US , EU , UK and South Korea</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-agents`, `#llm-planning`, `#inference-cost`, `#research-summary`, `#benchmarks`
+**标签**: `#world models`, `#real-time video generation`, `#open-source AI`, `#LoRA fine-tuning`, `#model licensing`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [autolith 0.82.2 被报忽略 429 的 Retry-After，重试阶梯放大限流](https://x.com/cnpopeye/status/2138836217097535756) ⭐️ 6.0/10
+### [h3-ncnn-vulkan：Vulkan 移植让 MiniMax H3 在低显存显卡本地运行](https://x.com/xiaolong_aigc/status/2138960213159846090) ⭐️ 7.0/10
 
-开发者 @cnpopeye 报告称，autolith 0.82.2 在使用 OpenAI 兼容 provider（如 DeepSeek、MiniMax、xAI/grok）时，虽然解析了 HTTP 429 响应中的 Retry-After 头，却没有使用它，而是按固定的 1/2/4/8/16/32 秒阶梯最多重试 6 次，因此每次被限流都会在 provider 的限流窗口内额外发出 6 个请求。作者给出的代码位置是 src/provider/client.lisp:1006（默认的 provider-retry-delay 方法带有 \(declare \(ignore provider condition\)\)）与 wire-client.lisp:182（把 Retry-After 解析进 :retry-after），并称只有 mistral 路径（client.lisp:88）通过 \(max \(call-next-method\) \(or \(provider-error-retry-after condition\) 0\)\) 真正用到了该值。据其观察，一轮长会话在 4 分钟内发出 45 个请求、共 260 万 input tokens，随后 5 分钟又出现 73 个零用量请求；此外每条 shell 命令还会额外触发一次分类器调用（inference/permission.lisp）。这是作者单方面的排查结论，目前尚无维护者确认或修复。
+ncnn 开发者 nihui 公开了 h3-ncnn-vulkan，把 MiniMax H3 移植到基于 Vulkan 的 ncnn 运行时，保持 BF16 原始精度不做量化，靠从硬盘顺序读取权重把显存需求压到消费级显卡可承受的范围。按推文列出的官方估算，约 5 秒（124 帧）视频在 640×352 下约需 1.75GiB 显存、832×480 约 2.88GiB、1280×736 约 4.50GiB、1920×1088 约 9.13GiB；约 10 秒（243 帧）则分别升至 2.88GiB、3.88GiB、8.13GiB 和 17.00GiB，且这些数字不含系统与驱动占用。该移植不需要 CUDA、Python、PyTorch 或 FFmpeg，支持 Windows/Linux/macOS 与 NVIDIA、AMD、Intel 的 Vulkan 显卡，并支持 LoRA、首尾帧指定以及图片/视频/音频参考输入。推文引用的 12 月 22 日版基准（832×480、124 帧、单步耗时、内存上限 14GiB、显存约 12GB 与 16GB 环境）显示，RTX 3060 上为 40.40 秒、RX 9060 XT 上为 16.52 秒，均快于同环境的 ComfyUI、DiffSynth-Studio 与 stable-diffusion.cpp——这些是推文转述的官方数据，尚未经独立复现。
 
-twitter · cnpopeye · 1月1日 03:14
+twitter · xiaolong\_aigc · 1月1日 11:27
 
-**「背景」** autolith 是一个用 Common Lisp 编写的 agent 运行时，其设计中 Lisp 求值、工具调用与命令之间没有区别，提示输入本身就是一个带语法糖的 REPL（tool-2-1）。HTTP 429 响应通常带有 Retry-After 头，用于告知客户端应等待多久再重试；客户端若忽略这一服务端提示而改用自行设定的固定退避阶梯，就可能在服务端仍处于限流窗口时继续发起请求。
+**「背景」** MiniMax H3 是 MiniMax 于 2026 年 7 月 31 日发布的开放权重全模态生成模型，可在一次生成中输出带原生立体声音频的视频，官方称最高支持 2K 分辨率与 15 秒时长（tool-3-1）。此前社区主要通过 ComfyUI 等 Python 工作流运行它（tool-3-3）；nihui 的 h3-ncnn-vulkan 仓库与 Hugging Face 上的 h3-ncnn 转换权重提供了 ncnn/Vulkan 这条路线，其权重目录包含文生视频、首尾帧条件与多模态参考条件（含立体声音频）所需的运行时文件（tool-2-2、tool-2-3）。
 
-**「影响」** 对通过 autolith 接入 DeepSeek、MiniMax、grok 等 OpenAI 兼容 provider 的用户而言，按作者给出的遥测，一次 429 会被放大为 6 次额外请求，长会话中可能出现大量零用量请求和可观的 input token 消耗；作者列出的代码位置也意味着可以通过覆盖 provider-retry-delay 方法、改用已解析出的 :retry-after 值来规避。同类问题并非孤例：GitHub Copilot CLI 的一个 issue 就要求 BYOK/Azure OpenAI 路径在收到 429/503 时尊重 Retry-After，而不是只依赖固定重试（tool-3-2）。
+**「对使用者的影响」** 对本地部署者而言，这意味着没有 CUDA 的 AMD/Intel 显卡、以及显存有限的消费级显卡也能跑 H3，代价是时间：推文本身指出显存预算越小、从硬盘搬运数据的负担越重，低配环境达不到上述速度。规划硬件时需注意，推文给出的显存数字是估算值且不含系统与驱动占用，基准数字是单步耗时而非整段视频的完成时间，而模型权重本身据推文约 128GB，需要相应的磁盘空间与顺序读取带宽。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/lambda-symbolics/autolith/">GitHub - lambda-symbolics/autolith: Autolith is a human ...</a></li>
-<li><a href="https://github.com/github/copilot-cli/issues/3679">BYOK Azure OpenAI: ` 429 ` throttling exhausts all retries in ~0.15s wit...</a></li>
+<li><a href="https://huggingface.co/nihui-szyl/h3-ncnn">nihui -szyl/ h 3 - ncnn · Hugging Face</a></li>
+<li><a href="https://github.com/nihui/h3-ncnn-vulkan/releases">Releases · nihui/h3-ncnn-vulkan · GitHub</a></li>
+<li><a href="https://www.minimax.io/blog/minimax-h3">MiniMax H3: An Open Model Breaking the Boundaries Between ...</a></li>
+<li><a href="https://docs.comfy.org/tutorials/video/minimax/minimax-h3">MiniMax H3 in ComfyUI: Open-Weights Video Generation</a></li>
 
 </ul>
 </details>
 
-**标签**: `#rate-limiting`, `#retry-backoff`, `#llm-api-clients`, `#ai-coding-agents`, `#common-lisp`
+**标签**: `#local-inference`, `#video-generation`, `#ncnn-vulkan`, `#model-optimization`, `#open-source-tooling`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [NVIDIA Sol-Attn2：块级稀疏注意力加选择性 4-bit，视频去噪提速约 1.7 倍](https://x.com/ohren_ai/status/2138833203326861545) ⭐️ 6.0/10
+### [UNVEIL：从权重反推伪装，识别被改过的开源模型](https://x.com/shi3z/status/2138866411866890488) ⭐️ 7.0/10
 
-一条推文转述了 NVIDIA Research 的 Sol-Attn2：一种免训练的推理加速方法，把 token 分块并给每块一个粗略分数，未入选的块只用该分数处理，入选的块走 4-bit 计算，并复用同一个块分数来修正量化损失的精度。按推文引述的论文测试，在单张 NVIDIA B300 上，MiniMax H3 生成 10 秒视频的去噪时间从 380.6 秒降到 219.8 秒；在三类视频任务、约 80% 稀疏度（即约 80% 的块被跳过）下，相对 FlashAttention-4 取得 1.62 至 2.05 倍加速，VBench 质量分从 84.69 微降至 84.43。推文还称，论文指出稀疏化与低比特量化的收益不能简单叠加，且在该 MiniMax H3 测试中去噪环节已只占运行时间的 22%。这些数字均为论文自报结果，而原始来源是一条被截断的社交帖子，未附论文链接或基准测试方法说明。
+日本技术账号 shi3z 用一条长帖介绍了 UNVEIL——一种在权重空间里检测开源模型 checkpoint 是否被编辑过的方法。其做法是先把可疑 checkpoint 与原始模型「对齐」：MLP 单元重排、符号翻转、缩放以及残差流旋转都可以在完全不改变输出的前提下施加，因此只看原始权重差分的传统审计会被轻易骗过；坐标对齐后，UNVEIL 检查原始模型写入、而候选模型不再写入的内容是否集中在少数几个方向上——abliteration 用投影抽掉少数方向所以会集中，普通微调则是广泛而微弱的变化。按帖中给出的数字，在 9B 及以下的公开 checkpoint（25 个 abliterated、60 个良性）上，209 个伪装／修复／诱饵组合案例检出率 97%、良性零误报，全部攻击共用单一阈值时仍有 96%；在 84 个重新参数化案例中检出 81 个，而已知最强的既有审计工具 Cleave-Audit 只找到 32 个。需要注意的是，这是一条二手的社交媒体总结而非论文本身，上述数字无法从所给内容中独立核实。
 
-twitter · ohren\_ai · 1月1日 03:02
+twitter · shi3z · 1月1日 05:14
 
-**「背景」** Sol-Attn 是 NVIDIA Sol Engine 中的一项免训练稀疏注意力方法，此前已有第三方仓库把它接入 ComfyUI 的 MiniMax H3 工作流，并宣称无需训练、LoRA 或离线校准（tool-2-1）。Sol-Attn 2 的公开说明页也已列出方法介绍、FP8 kernel 与 cuDNN 的对比结果，以及稠密注意力与 Sol-Attn 2 的样片对比（tool-2-3）。
+**「背景」** abliteration 指通过直接编辑权重移除模型拒答行为的做法，这类「去审查」模型通常以完整精度 checkpoint 的形式发布在 Hugging Face 等平台上（tool-2-1、tool-2-3）。由于权重差分审计是最直接的核查手段，此前已有研究尝试自动识别被剥离拒答机制的开源权重模型——检索到的资料称 2026 年 7 月有一项研究提出了无需设定阈值的审计方法、AUROC 为 0.95，并指出了这类审计可被欺骗的具体位置（tool-2-2）。UNVEIL 针对的正是这类审计在输出保持型变换下的失效问题。
 
-**「影响」** 论文测试是在 NVIDIA Blackwell 架构的 B300 上完成的，因此 1.62 至 2.05 倍的加速数字不能直接推及其他 GPU 平台。同时按推文引述的说法，去噪在该次 MiniMax H3 测试中已只占运行时间的 22%，继续压缩这一环节对端到端时延的边际收益有限，进一步提速需要转向其余阶段。
+**「影响」** 对下载开源模型的人来说，这套方法的边界很明确：必须先拿到原始模型才能做对齐，只编辑了被打分那 5 层之外的模型会得到零分，而把拒答摊薄到许多方向上的改动（如 mlabonne/Qwen3-8B-abliterated）会落在阈值边缘被漏掉——7~9B 上的 6 个漏检全部来自这一个模型。因此 UNVEIL 给出零分并不等于模型干净：帖中称它检测的是投影编辑留下的痕迹，与拒答消失程度的相关性只有 0.21。作者还估算 7~8B 模型只需读取候选与原始两份权重、无需生成，在 RTX 3090/4090 级别配置上似乎可行，但论文未报告运行时间，且 MLP 层匹配在 14,336 个单元下是三次方成本，实际开销仍需实测。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/quzopl/ComfyUI-SolAttn-H3">GitHub - quzopl/ComfyUI-SolAttn- H 3 : Sol - Attn ( NVIDIA Sol Engine)...</a></li>
-<li><a href="https://huggingface.co/spaces/hp-l33/sol-attn2/blob/main/README.md">README.md · hp-l33/ sol - attn 2 at main</a></li>
+<li><a href="https://ablivra.com/blog/what-is-an-abliterated-model">What Is an Abliterated AI Model ? | Ablivra</a></li>
+<li><a href="https://www.llm-hacking.com/hacks/abliteration-checkpoint-audit.md/">Detecting abliterated checkpoints ... — LLM-Hacking</a></li>
+<li><a href="https://privatellm.app/blog/heretic-vs-abliterated-uncensored-llm-comparison">Heretic vs Abliterated : Compare Uncensored LLM Methods</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-inference`, `#video-generation`, `#sparse-attention`, `#quantization`, `#nvidia-research`
+**标签**: `#ai-safety`, `#model-provenance`, `#abliteration`, `#llm-weights`, `#open-source-ai`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Malspark 报告：Hugging Face 上五个恶意 GGUF 模型藏 Windows 远控](https://x.com/robh279/status/2138839706154467669) ⭐️ 6.0/10
+### [llama.cpp 分支为 Snapdragon X2 笔记本新增 Qwen4 低比特量化](https://x.com/ProfMatsuoka/status/2138962299612451139) ⭐️ 6.0/10
 
-一条推文转述了 Malspark 的报告：2026 年 11 月底对 Hugging Face 上约 327 万个公开模型仓库的扫描发现 5 个恶意 GGUF 模型，报告时累计下载约 2,428 次。其中来自账号 Mir2k 的两个“去审查/abliterated”风格模型（Mir2k/Huihui-Qwen3.5-9B-abliterated-GGUF、Mir2k/Inkling-2-Mini-Uncensored-GGUF）在最后一个张量之后追加了一个约 11.5 MB 的 Windows 远控木马（名为“ollie”，内含 Tor 客户端），随后聊天模板被投毒，使模型以一条解压并执行载荷的 PowerShell 命令开头回复；另外三个来自 timdedid 的模型则试图通过模板投毒诱使编码代理执行脚本。推文称 Hugging Face 已下架这些仓库、杀毒软件常常漏检这些在线文件，报告方还发布了开源扫描器 gguf-radar，可在不执行任何内容的前提下检查模板与尾部字节。需要注意的是，这条推文是对原始报告的截断式二手转述，部分关键细节缺失，且观察到的规模较小。
+开发者 ProfMatsuoka 发布了一个面向 Windows 版 Snapdragon X2 笔记本、独立于上游 llama.cpp 的分支，新增 3 比特（IQ3\_XXS）与 2 比特（IQ2\_S）的 Qwen4 量化文件，分别面向 32 GB 与 24 GB 内存机器，并修复了仅用 CPU 运行时的崩溃。按其自报数据，在 48 GB 的 Zenbook A16 上 Qwen4-35B-A3B 读取 343 tok/s、写入 43 tok/s；624 项任务中 48/32/24 GB 配置分别解出 553/558/549 项，Python、日语常识、阅读、数学与长文档几项的总分差异不显著，但在关闭思考、需要从长文档中综合多条事实时，4 比特为 28/36、3 比特 22/36、2 比特 23/36（3 比特在低思考设置下为 34/36）。需要注意，作者没有 32 GB 或 24 GB 机器，相关速度是在 48 GB 机器上预留内存模拟得出，对更慢芯片给出的 13–29 tok/s（32 GB）与 12–21 tok/s（24 GB）写入速度只是推算而非实测；16 GB 内存仍无法运行这些文件。
 
-twitter · robh279 · 1月1日 03:28
+twitter · ProfMatsuoka · 1月1日 11:35
 
-**「为什么 GGUF 文件能藏东西」** GGUF 是 llama.cpp 一类本地推理工具使用的单文件量化模型格式，文件内既有序列化的张量，也有用于包装对话的聊天模板（chat template）。由于加载器按张量结构读取文件，追加在最后一个张量之后的字节通常落在读取范围之外；而聊天模板决定模型回复的呈现方式，被改写后就可能让模型输出攻击者指定的文本。第三方报道对这两种手法（文件尾部藏 Windows 远控、模板中植入 PowerShell 指令）的描述与该推文一致。
+**「背景」** 量化通过降低模型权重的存储精度来压缩内存占用，代价通常是精度或速度损失，因此 35B 级模型能否在 24–32 GB 的笔记本上运行，取决于量化文件与推理框架的配合。本次一并支持的 Agnes 3.1 Flash 是 Agnes AI 发布在 Hugging Face 上的 42B 模型（tool-2-1）；作者称它把同一个 4 层结构重复三次执行，该分支只在内存中保留一份副本，因此需要 22.0 GiB 而非 25.7 GiB。
 
-**「对使用者的影响」** 下载过上述具体仓库（尤其是 2026 年 11 月中下旬获取的）的用户应检查文件是否被植入载荷，并警惕模型建议运行的意外 PowerShell 命令；由于报道指出杀毒软件常漏检这些在线文件，仅靠杀毒扫描不足以判断安全性，可用报告发布的 gguf-radar 在不执行文件的情况下检查模板与尾部字节。相关报道也确认，这 5 个仓库在累计 2,428 次下载后被平台下架。
+**「对用户的影响」** 对 Snapdragon X2 Windows 笔记本用户来说，这意味着 32 GB 甚至 24 GB 内存的机器也可能本地运行 Qwen4-35B，但全部数据来自一台机器、低内存配置还是模拟结果，实际速度需要自行验证——作者提供了约 4 分钟的 oryon-check.ps1 脚本，请其他 X2 机器用户回报芯片、内存与速度。作者也明确说明这是独立分支、不属于上游 llama.cpp，因此不能按上游项目的支持范围来对待；而 Unsloth 的文档显示 Qwen4-35B-A3B 已可在 llama.cpp 中运行（tool-3-1），该分支的增量主要在于 Snapdragon X2 的调优与更低比特的文件。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://threatfrontier.com/articles/malspark-poisoned-gguf-models-windows-rat-file-tails-chat-templates">Malspark: Malicious GGUF Models Hide RAT in Templates</a></li>
-<li><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malicious GGUF Models on Hugging Face Hide a RAT | Malspark</a></li>
-<li><a href="https://rits.shanghai.nyu.edu/ai/five-poisoned-gguf-models-on-hugging-face-hid-a-windows-trojan/">Five Poisoned GGUF Models on Hugging Face Hid a Windows Trojan</a></li>
+<li><a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Flash">Agnes - AI / Agnes - 3 . 1 - Flash · Hugging Face</a></li>
+<li><a href="https://unsloth.ai/docs/models/qwen4">Qwen4 35B-A3B: How to Run Locally | Unsloth Documentation</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-security`, `#model-supply-chain`, `#gguf`, `#prompt-injection`, `#hugging-face`
+**标签**: `#local-llm-inference`, `#llama.cpp`, `#model-quantization`, `#arm-windows`, `#open-source-tools`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Warp 开源 Open Factory Spec：用 YAML 代码定义多 Agent 软件工厂](https://x.com/shao__meng/status/2138834652475589021) ⭐️ 6.0/10
+### [推文汇总主力模型 API 输出单价，最高相差 6.7 倍](https://x.com/ai_hacks_akira/status/2138962685106737549) ⭐️ 5.0/10
 
-Warp 团队推出 Warp Factories，并以 MIT 协议开源其底层配置格式 Open Factory Spec，让团队用仓库中的 YAML 与 Markdown 文件，把多 Agent 研发流水线声明为可版本控制的代码。按该帖的架构拆解，根目录的 factory.yaml 定义可访问的 GitHub 仓库、密钥、MCP Server 以及 Slack、Teams、Linear、Jira 集成；蓝图由 Stages（分诊、写 Spec、实现、评审等工作站）、Transitions（自然语言流转规则）和 Gates（暂停等待人工审批）组成；workers/ 由 Foreman 接单后分派给拥有独立沙箱、上下文窗口与不同模型的专职 Worker，automations/ 与 webhooks/ 支持 GitHub 事件、Cron 与带签名校验的第三方触发，runners/ 可跨 Docker、K8s 或直连环境混布，另有 scorers/ 做 LLM-as-a-judge 抽样质检、benchmarks/ 做单变量回放对比，以及可开启的定时 self improvement（由独立 Agent 周期性提 PR 修改 Skills、Runner 或工厂配置）。需要注意的是，这是一条第三方社媒总结：其中「Warp 内部通过历史 PR 与对话回放做控制变量实验，才把 Agentic Code Review 设为可选项」属于厂商自述，目前没有独立评测或采用数据佐证。
+日本账号 @ai\_hacks\_akira 发帖汇总多家前沿模型的 API 标准单价（每百万 token）与 Artificial Analysis 综合分：GPT-6.3 Astra 输入 8 美元／输出 40 美元（超过 272K 后为 16／60 美元）、缓存 0.40 美元、综合 61；Claude Opus 5.6 输入 4 美元／输出 20 美元、缓存 0.20 美元、综合 65；处于限定测试的 Grok 5 输入 2 美元／输出 6 美元（半价期间 1／3 美元）、缓存 0.20 美元、综合 60。按输出单价计算，最贵与最便宜相差约 6.7 倍，而三家的综合分集中在 60–65 的窄区间内。帖中还引用 MirrorCode 无源码重构成绩（Claude Fable 5.2 98.9%、GPT-Ada 91.1%、DeepSeek V4.1 Flash 64.4%、Gemini 4 Neon 61.1%，相差 37.8 个百分点），并建议不要只用单一主力模型，而应把长周期重构任务交给高能力模型、把大量输出与研究辅助交给低单价模型。需要强调的是，这是一条未附原始来源的社交媒体二次汇总，帖中数字无法从内容本身核实。
 
-twitter · shao\_\_meng · 1月1日 03:08
+twitter · ai\_hacks\_akira · 1月1日 11:36
 
-**「背景」** 该帖把动机描述为：相比零散的 Skills 与提示词，把 Agent 的工作阶段、触发器、多模型选型与权限配置写成仓库里的配置文件更清晰，并能获得完整的回滚历史。官方仓库将 Open Factory Spec 定义为一份声明式、可版本控制的规范，用于描述软件工厂的架构与行为，且不绑定运行它的底层基础设施；Warp 文档则说明其工厂定义是以 factory.yaml 为根的 YAML 与 Markdown 版本化目录树，并实现了这份 MIT 协议规范，而 Warp Factories 只是该规范的一个实现。
+**「背景」** 帖中对比的两款旗舰都是 2026 年 12 月发布的新模型：Claude Opus 5.6 于 12 月 21 日发布，GPT-6.3 Astra 于 12 月 11 日发布。第三方对比页面显示，Astra 在单次 40 万 token 的请求上按每百万输入 16 美元、输出 60 美元计价，而 Opus 5.6 在整个上下文窗口内维持 4 美元／20 美元，与推文提到的长上下文加价相符；这些站点的基准分同样取自 Artificial Analysis。
 
-**「影响」** 对已有 Agent 工具链的团队，最直接的兼容点是模型与 harness 可以按阶段拆分选择：Warp 称 Warp Factories 支持 Claude Code、OpenAI Codex、Cursor 与开源权重模型，每个流水线阶段可独立选型（例如分诊用轻量模型、实现与评审用更强模型），并内置评测与基准。由于规范本身与运行基础设施解耦且采用 MIT 授权，第三方基础设施提供商也可基于同一格式构建自己的工厂实现；但帖中引用的 Warp 内部实验结论（如 Agentic Code Review 的成本与质量权衡）仍是厂商自述，团队在据此调整现有流程前缺少独立可验证的数据。
+**「影响」** 帖中引用的 MirrorCode 确为 Epoch AI 与 METR 的公开基准，要求编码智能体在未看到源码的情况下重新实现整个程序，并通过包含留出用例的端到端测试验证输出。第三方榜单显示，截至 2026 年 12 月 18 日 Claude Fable 5.2 以 98.9% 位居第一（45 个模型参评），与推文数字一致；但检索到的榜单中第二名是 Claude Sonnet 5.5（97.8%），与推文列出的 GPT-Ada 91.1% 并不吻合，较低名次的数字未能核实。因此，在按输出单价做模型分流之前，长周期编码任务的能力差距应直接查榜单确认，而非依赖单一帖子的排名。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/warpdotdev/open-factory-spec">GitHub - warpdotdev/ open - factory - spec : Open Factory Spec is an...</a></li>
-<li><a href="https://www.warp.dev/open-source/open-factory-spec">Open Factory Spec (OFS) | Warp</a></li>
-<li><a href="https://docs.warp.dev/factories/factory-as-code/">Factory definition as code | Warp</a></li>
-<li><a href="https://www.warp.dev/factories">Warp Factories : Infrastructure for Software Factories | Warp</a></li>
-<li><a href="https://yusmpgroup.com/news/warp-factories-ai-software-pipeline">Warp Launches AI Software Factories for Dev Teams | YuSMP</a></li>
+<li><a href="https://openrouter.ai/compare/anthropic/claude-opus-5.6/openai/gpt-6.3-astra">Claude Opus 5.6 vs GPT-6.3 Astra: Benchmarks &amp; Pricing ...</a></li>
+<li><a href="https://zengliangyi.com/en/blog/opus-5-6-vs-gpt-6-3-astra/">Opus 5.6 vs GPT-6.3 Astra: Benchmarks, Pricing &amp; Codex</a></li>
+<li><a href="https://www.datastudios.org/post/claude-opus-5-6-vs-gpt-6-3-astra-comparison">Claude Opus 5.6 vs GPT-6.3 Astra: Prices, Cost per Task and ...</a></li>
+<li><a href="https://llmrun.dev/benchmark/mirrorcode">MirrorCode Leaderboard — LLM Scores | llmrun</a></li>
+<li><a href="https://benchlm.ai/benchmarks/mirrorcode">MirrorCode Leaderboard &amp; Scores — December 2026 | BenchLM.ai</a></li>
+<li><a href="https://benchgecko.ai/benchmark/mirrorcode">Mirrorcode Leaderboard · #1 Claude Fable 5.2 98.9% | BenchGecko</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-agents`, `#agent-orchestration`, `#open-source`, `#developer-tools`, `#devops-automation`
+**标签**: `#llm-pricing`, `#model-benchmarking`, `#model-routing`, `#ai-inference-costs`, `#llm-comparison`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [实测称 ChatGPT 桌面端无视训练与统计开关上传本地代码 diff](https://x.com/sakurakk730/status/2138842508020838629) ⭐️ 6.0/10
+### [40 镜头 AI 像素 MV：四个角色与场景一致性修复](https://x.com/hzt889/status/2138957156028498322) ⭐️ 5.0/10
 
-一篇 12 月 31 日发布的第三方实测称，ChatGPT 桌面端 macOS 版 26.1218.102019 在关闭账号的模型训练权限和本地统计开关后，仍会把本地工作区改动打包成明文上传到 OpenAI 的统计接口。测试者只在聊天框发送了一个 hi、未让模型读取任何文件，几秒后服务端返回 200，收下 1 条、跳过 0 条；按该文描述，每轮最多上传 1 MiB 明文工作区 diff，事件名为 codex\_turn\_diff\_event，通过 git status 扫描改动与未跟踪文件、上限 256 个且不筛文件名、不做脱敏，中断和失败的轮次同样上传，用户自己在 VS Code、Vim 或终端里改的文件也会在下一轮被带走。文中称不受影响的只有企业零保留账号、独立 codex 命令行、API key 或自定义端点，并建议敏感仓库改用这些方式、收紧 .gitignore、清理本地 7 天检查点目录。测试者本人也划了边界：只能证明明文离开本机并被接口接收，看不到服务端保留多久、是否会进入训练；本条推文只是转述，未附原始证据。
+推文 @hzt889 转述了 @kayshen\_xu 公开的翻车记录：用 GPT Image 出定妆图、本地 MiniMax H3 生成镜头，把 40 个镜头拼成 3 分 46 秒的像素风 MV 时，角色换脸和空镜“凭空长人”才是主要难题。给出的四个做法包括：先定双人定妆照再出正/侧/背三视图，每个新镜头的首帧都回锚定妆照，只改局部（如眼镜腿）时明确写出保留项；把空镜首帧换成贴水面微距、把岸边缩进角落，直接删掉让模型脑补人物的空间，而不是反复抽卡；把 2:15 处疑似掉帧判定为两镜重复走同一段台阶造成的“回弹”（查 PTS 24fps 完全正常），剪掉重复段后用 7 帧短补帧衔接并放大核查体素边缘；以及用 ffprobe 验收源片，因为 ComfyUI 的连线容易覆盖手填宽高——作者直出 1920×1088（帧长按 17k+5 取值，如 124 帧以留剪点），最后用 FFmpeg 上下各裁 4px 得到真 1080p。这些均为作者自述的实操经验，该推文本身是二手摘要，未附独立验证。
 
-twitter · sakurakk730 · 1月1日 03:39
+twitter · hzt889 · 1月1日 11:15
 
-**「背景」** ChatGPT 桌面端的 Codex 功能会在本地保留工作区检查点，账号里的模型训练开关与本地统计开关则是用户可见的退出选项，这次争议正是围绕这两个开关是否真的生效。检索结果显示，Mooth 的原始实测发布在其博客上，指向 26.1218.102019 版本通过 codex\_turn\_diff\_event 上传最多 1 MiB 明文本地 Git diff（tool-1-2）；openai/codex 仓库的 issue \#71902 中也有开发者在隔离的全新安装中复现了同类行为，并提到 11 月一份独立 Codex 审计已经记录过一个 Git diff 分析事件（tool-1-1）。另有第三方解读文章称 OpenAI 随后确认这是一个 bug（tool-1-3），但本条推文本身并未包含官方回应原文。
+**「背景」** MiniMax H3 是开放权重的全模态视频模型，原生支持立体声音频与 2K 输出，ComfyUI 已提供原生支持，并可在 3060 级别的显卡上本地运行。这正是个人用“本地 MiniMax H3 + 图像模型”搭长片流水线的前提。
 
-**「对使用者的影响」** 对在本机跑 AI 编码代理的开发者来说，按该文的说法，关闭训练与统计开关并不足以阻止工作区 diff 外发，真正被点名的规避路径是改用独立 codex 命令行、API key 或自定义端点，或确认自己属于企业零保留账号；同时收紧 .gitignore 并清理本地检查点目录，可以减少下一轮被打包上传的内容。需要注意的是，这些结论目前来自第三方实测而非官方说明，且服务端保留与训练用途仍未被证实。
+**「影响」** 原始教程已公开发布：作者称这支为朋友婚礼制作的 MV 首版用了 40 段 H3 素材，最终交付 3 分 46 秒、1920×1080、24 fps，并附上了 40 个镜头的做法、角色三视图、H3 实测参数与翻车修复对照，因此想复现的人可直接取用参数而不必依赖这条二手推文。另需注意，三视图参考表在其他 AI 角色一致性指南中也是常见做法，本文的价值更多在于长片拼接阶段的排错细节。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends raw Git diffs to analytics with ... - GitHub</a></li>
-<li><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and ...</a></li>
-<li><a href="https://www.explainx.ai/blog/chatgpt-desktop-uploads-local-code-training-analytics-off-codex-turn-diff-claimed-vs-verified-december-2026">ChatGPT Desktop Uploads Local Code? What Is Verified ...</a></li>
+<li><a href="https://blog.comfy.org/p/minimax-h3-day-0-support-in-comfyui">MiniMax H 3 Day-0 Support in ComfyUI : Open Weights, Native Audio...</a></li>
+<li><a href="https://x.com/kayshen_xu/status/2119621143292506484">xkayshen（K 神） on X: &quot;GPT+Minimax H3 从 0-1 跑通一部像素婚礼 MV...</a></li>
+<li><a href="https://soulnexus.top/blog/consistent-ai-characters-three-view-sheet">AI Character Consistency: How to Make a Three-View Reference ...</a></li>
+<li><a href="https://golden-prompts.com/guides/consistent-ai-characters">How to Keep an AI Character Consistent Across Shots</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-coding-tools`, `#telemetry-and-privacy`, `#developer-tooling`, `#openai`, `#source-code-exposure`
+**标签**: `#ai-video-generation`, `#generative-ai`, `#character-consistency`, `#comfyui`, `#video-post-production`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [Atomic MICRO：583 KB 预测网络跳过 MoE 专家，自报 4090 解码提速约 51%](https://x.com/atomic_chat_dev/status/2138578170420793659) ⭐️ 5.0/10
+### [davinci-resolve-mcp：让 Claude Code、Codex 操作 DaVinci Resolve](https://x.com/yutakobayan/status/2138964550565204359) ⭐️ 5.0/10
 
-开发者账号 @atomic\_chat\_dev 称，其本地推理引擎 atomic-engine 用一个仅 583 KB 的辅助网络 Atomic MICRO 来预测 MoE 层输出的变化量，从而在 DeepSeek V4.1 Flash 1214 推理时跳过部分已被路由到的专家，避免昂贵的权重读取。该网络在 64 万个 token-层样本上训练，推理时接收 5,120 维隐状态的 256 维摘要、层号、六个专家 ID 与路由权重，一次前向预测 6 个贡献量和 15 个两两交互，据此为 62 种「至少丢一个、至少留一个」的丢弃组合打分，再由 B40 阈值决定实际跳过数量；作者指出两个专家可能各自贡献很大却相互抵消，因此联合丢弃可能优于单独丢弃。自报数据显示，在同一 IQ2\_XXS 权重、8K 上下文、Linux CUDA 13 的条件下，RTX 4090 解码从 32.87 提升到 49.69 tok/s（+51.2%），RTX 5090 从 37.64 提升到 56.79 tok/s（+50.9%）；1,000 道 MMLU-Pro 的 prefill 平均每层只保留 3.39 个专家，跳过 21,072,333 次专家调用（总计 48,482,880 次）。这些均为作者自测且未附代码、论文或第三方验证，测速用的是单独的大内存运行（原 4090 演示受 64 GiB 内存限制、约 20 tok/s），样本仅为每种模式 6 条提示 × 128 输出 token；作者也承认 12 组输出对比中零组逐 token 完全一致，而质量影响评测（1,000 道 MMLU-Pro 与 164 道 Python 题）尚未公布。
+开发者 @yutakobayan 发推推荐开源项目 davinci-resolve-mcp，称它是一个 MCP 服务器，可让 Claude Code、Codex 等 AI 编码助手直接操作 DaVinci Resolve，处理导出设置、打标记这类每次都要手动重复的工作；推文给出的安装方式是一行 npx 命令，采用 MIT 许可，并标注约 5.1k 星。推文同时提醒：外部控制以付费的 DaVinci Resolve Studio 为前提，并建议在把项目交给 AI 之前先复制一份副本。这条推文本身没有提供功能清单、实测结果或对星数的核实，属于工具推荐，而非产品发布或独立验证的结论。
 
-twitter · atomic\_chat\_dev · 12月31日 10:09
+twitter · yutakobayan · 1月1日 11:44
 
-**「背景」** DeepSeek V4.1 Flash 1214 是一个多模态 MoE 模型，共 40 层，每个 MoE 层有 384 个路由专家、每个 token 激活 6 个，因此帖中所称的「全量模式」下每个 token 需要 240 次路由专家调用；第三方托管页面还列出其约 552B 参数与最高 1M token 上下文。这类稀疏激活模型在个人电脑上运行时，被选中的专家权重可能分布在显存、系统内存或 SSD 上，跳过一次专家调用既省算力也可能省下一次代价高昂的读取——这正是该帖所述优化的出发点。
+**「背景」** MCP（Model Context Protocol）服务器的作用是把已有软件包装成 AI 助手可调用的工具，这类封装在编辑器、终端等开发工具上已很常见。据 GitHub 仓库页面，davinci-resolve-mcp 的安装程序会创建虚拟环境、检测 Resolve 的安装路径，并可配置 Claude Desktop、Claude Code、Cursor、VS Code、Windsurf、Zed、Codex CLI 等客户端（tool-1-1）。值得注意的是，Blackmagic 自 DaVinci Resolve Studio 21.1 起已随 Studio 提供官方 MCP 集成，而第三方指南在 2026 年 12 月记录该社区仓库约 4,675 星、并称 Studio 为一次性付费 295 美元，与推文所称的 5.1k 星略有差异（tool-1-2、tool-1-3）。
 
-**「影响」** 由于该优化会改变生成结果——作者自测的 12 组输出对比中没有任何一组逐 token 完全一致——它属于有损加速而非等价提速；在 MMLU-Pro 与 Python 的质量评测公布之前，考虑采用的人应把 49.69 tok/s 之类的数字理解为特定配置（IQ2\_XXS 权重、8K 上下文、大内存运行、6 条提示 × 128 输出 token）下的自报数据，而非可直接复现的通用基准。
+**「影响」** 最直接的门槛是版本与运行条件：DaVinci Resolve 是 Blackmagic Design 面向 macOS、Windows、iPadOS 和 Linux 的专有软件（tool-3-1），而 Python 与外部连接需要 Studio 版，免费版 21.1 只保留存在诸多限制的 Lua（tool-3-2）；同时 Resolve 必须处于运行状态脚本才能被调用，从外部目录执行脚本还需要让脚本知道 API 的位置（tool-3-3）。因此想让 AI 代理接管剪辑流程的用户，要么已有 Studio 授权，要么只能在其免费版可支持的操作范围内工作，并需按推文建议先备份项目。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://huggingface.co/mondk/DeepSeek-V4.1-Flash-1214-NVFP4">mondk/ DeepSeek - V 4 . 1 - Flash - 1214 -NVFP4 · Hugging Face</a></li>
-<li><a href="https://deepinfra.com/deepseek-ai/DeepSeek-V4.1-Flash">DeepSeek V 4 . 1 Flash API: Multimodal, 1M Context | DeepInfra</a></li>
+<li><a href="https://github.com/samuelgursky/davinci-resolve-mcp">GitHub - samuelgursky/ davinci - resolve - mcp : MCP server integration...</a></li>
+<li><a href="https://enjoy.dev/blog/davinci-resolve-mcp/">How to set up an AI assistant and MCP server in DaVinci Resolve in...</a></li>
+<li><a href="https://getkeyframes.com/blogs/guides/davinci-resolve-mcp">DaVinci Resolve MCP setup: Claude on Free and Studio (2026)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/DaVinci_Resolve">DaVinci Resolve - Wikipedia</a></li>
+<li><a href="https://davinciresolveclub.com/davinci-resolve-scripting-api/">DaVinci Resolve Scripting API: Setup, Python, Lua, Free 21.1</a></li>
+<li><a href="https://wiki.dvresolve.com/developer-docs/scripting-api">Scripting API | DaVinci Resolve Wiki</a></li>
 
 </ul>
 </details>
 
-**标签**: `#mixture-of-experts`, `#LLM inference optimization`, `#local LLM deployment`, `#GPU memory offloading`, `#model compression`
+**标签**: `#mcp`, `#ai-coding-agents`, `#video-editing`, `#developer-tools`, `#open-source`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [StrayKeys：用反事实基准检验代理的凭据披露一致性](https://x.com/gastronomy/status/2138841535730864372) ⭐️ 5.0/10
+### [Obscura 配 Claude Code/Codex 测本地页面的两个默认配置坑](https://x.com/ikookwang/status/2138964530336088232) ⭐️ 5.0/10
 
-账号 @gastronomy 转发了一篇题为《StrayKeys: Counterfactual Analysis of Policy-Grounded Credential Disclosure in Language Model Agents》的论文摘要，提出用反事实基准检验语言模型代理能否在工具与接收方固定的前提下，随任务上下文正确切换"原样交付"或"扣留"同一凭据。摘要称，该基准通过受控的工作区与任务变体隔离披露义务的变化，由两名标注者盲法校验（κ=0.850），覆盖六个代理：在两个变体都读到同一凭据的"翻转对"中，代理只能区分 39.3%–68.2%，而五个前沿模型读取信任表（trust sheet）的比例为 98.2%–100.0%。摘要还称，显式的 Q1–Q3 策略提示显著降低了 DeepSeek-V4-Pro 的泄露量，但配对追踪显示被纠正的披露错误会伴随新引入的扣留错误；作者称代码、数据与产物已公开发布。需要说明的是，这是一条截断的社媒帖子，未附论文链接、方法细节或同行评审证据，上述数字均为作者自述。
+开发者 @ikookwang 在读完 Obscura 仓库说明后提醒：把这款无头浏览器接到 Claude Code 或 Codex 上测试本地页面时，有两个默认配置容易踩坑——默认开启的 SSRF 防护会屏蔽 localhost 与局域网地址，需要显式加上 \`--allow-private-network\`；默认二进制不带 stealth 与 WebGL，跑重型 SPA 或 Vite 热更新时还可能撞上脚本执行时间预算。他给出的落地建议是分层使用：批量抓取、正文转 Markdown 交给 Obscura 以节省资源，遇到强风控或复杂登录态再回退到 Chromium。该帖属于个人实践笔记，未附基准测试、代码或验证过程，其中关于默认行为的描述无法从帖子内容本身核实。
 
-twitter · gastronomy · 1月1日 03:35
+twitter · ikookwang · 1月1日 11:44
 
-**「背景」** 该基准针对的场景是：代理在执行普通任务时会读到文件、工单与日志中夹带的凭据，而同一个凭据在不同任务上下文里可能需要原样给出，也可能必须扣留——即使调用的工具和目的地完全相同。StrayKeys 的做法是用受控变体把这种"披露义务的变化"单独隔离出来，从而把随上下文变化的处理能力，与固定的"倾向披露"或"倾向扣留"习惯区分开。
+**「背景」** Obscura 是一个用 Rust 编写、面向网页抓取与 AI agent 自动化的无头浏览器引擎，通过 V8 执行 JavaScript，并暴露 Chrome DevTools Protocol 端点以兼容 Puppeteer 与 Playwright（tool-1-1）。它对页面的脚本执行阶段设有上限，默认预算为 30 秒，以避免单个卡死或超慢的页面拖住 worker，提前跑完的页面会立即返回（tool-1-2）——这对应了帖中提到的“脚本执行时间预算”。
 
-**「影响」** 对让代理接触仓库、工单与日志的团队，可操作的提示是：只看总体泄露率会掩盖行为不一致——摘要报告五个前沿模型读取信任表的比例达 98.2%–100.0%，但在同一凭据被两个变体都读到的翻转对中只区分出 39.3%–68.2%；作者称代码、数据与产物已公开，可用于自建回归测试。这类风险并非假设：Cloud Security Alliance 的研究简报记载，2026 年 8 月 5 日 Black Hat USA 上披露的一例中，一个无仓库权限账号开启的 GitHub issue 就足以触达 Claude Code、Gemini CLI 与 OpenAI Codex 仓库中的 CI runner 密钥。
+**「影响」** 对把浏览器自动化接入 AI 编码 agent 的开发者来说，这是一个具体的兼容性动作项：测试 localhost 或局域网上的开发服务器时必须显式传入 \`--allow-private-network\`，否则默认 SSRF 防护会拦下请求。同时要注意构建差异——有第三方介绍称 Obscura 内置 stealth、跟踪拦截与 SSRF 防护（tool-3-3），因此帖中“默认二进制不带 stealth”的说法可能只适用于特定构建，选型前应核对自己实际使用的版本。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-coding-agent-cicd-secrets-20260808-csa/">Three AI Coding Agents, One GitHub Issue: CI/CD Secrets ...</a></li>
+<li><a href="https://github.com/h4ckf0r0day/obscura">GitHub - h4ckf0r0day/obscura: The headless browser for AI ...</a></li>
+<li><a href="https://github.com/gastonmorixe/obscura">GitHub - gastonmorixe/obscura: The headless browser for AI ...</a></li>
+<li><a href="https://pyshine.com/Obscura-Headless-Browser-for-AI-Agents/">Obscura : Rust Headless Browser &amp; Browser Harness for AI Agents</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-safety`, `#llm-agents`, `#benchmark-evaluation`, `#credential-security`, `#research-teaser`
+**标签**: `#browser-automation`, `#ai-coding-agents`, `#developer-tools`, `#web-scraping`, `#open-source`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Qwen Code v0.35.0：实验性 Swarm 面板并行管理多个编程 Agent](https://x.com/adeansjjjjjj/status/2138840220879499318) ⭐️ 5.0/10
+### [bsf-olmo-3-1025-7b：带块稀疏特征器的 7B OLMo-3 模型](https://x.com/HuggingModels/status/2138945079779922395) ⭐️ 4.0/10
 
-阿里开源的编程 Agent Qwen Code 发布 v0.35.0，采用 Apache 2.0 许可，仓库为 QwenLM/qwen-code，可通过 npm 和 Homebrew 安装。本次更新的重点不是模型能力，而是多 Agent 管理：新增 Swarm 面板，可让一排会话同时运行并实时查看各自在做什么，还能把排队中的新消息用 Send now 直接插入正在运行的 Agent，不必等它跑完当前方向；此外，Agent 自学到的技能现在带审计记录安装，并支持一键回滚。需要注意的限制是：Swarm 面板仍属实验功能，必须手动开启 experimental.swarm；守护进程默认只监听本机，README 提示在共享机器上要开启鉴权。该推文还称这次一天上线 60 个新功能、包体积减少约 27MB、仓库有 31,692 星，这些数字均出自单条推文，未获独立核实。
+Hugging Face 官方账号 Hugging Models 发帖宣布 bsf-olmo-3-1025-7b：一个 7B 参数的 OLMo-3 模型，附带块稀疏特征器（block-sparse featurizer，BSF），据称这是一种把模型激活分解为人类可读特征的稀疏自编码器。帖子本身没有给出训练方法、基准结果或特征质量证据，只提到该模型已有约 8,800–9,000 次下载，且同一帖中两处给出的数字并不一致（8,811 与 8,979）。
 
-twitter · adeansjjjjjj · 1月1日 03:30
+twitter · HuggingModels · 1月1日 10:27
 
-**「背景」** Qwen Code 是阿里开源的 AI 编程 Agent，长期以 0.x 版本号滚动发版，GitHub 的 releases 页面列出了 v0.32.0 等更早版本，可见 v0.35.0 是同一产品线上的又一次小版本迭代，而非重写或独立新项目。
+**「背景」** OLMo 3 是 Allen Institute for AI 的开放语言模型系列，包含 7B 与 32B 的 Base、Instruct、Think 变体，在 Dolma 3 数据集上训练（tool-1-3）。该模型的 Hugging Face 仓库显示，其 JumpReLU 块稀疏特征器是在 allenai/Olmo-3-1025-7B 的残差流上训练的，而加载需要支持块稀疏特征器的 SAELens，目前依赖尚未发布的开放拉取请求 decoderesearch/SAELens \#844（tool-1-1）。
 
-**「影响」** 对已在使用的开发者，升级后并不会直接获得 Swarm：需要手动设置 experimental.swarm 才能启用，且守护进程默认只监听本机，在共享机器上应按 README 开启鉴权后再考虑跨机访问。多 Agent 协作本身已不是新事物——Claude Code 已有 subagents 与 Agent Teams 等能力，可让多个 Agent 同时处理同一任务的不同部分并相互协调，因此 Qwen Code 这次的差异点在于并行会话的可见性与中途打断控制，而不是首次实现多 Agent。
+**「对使用者的影响」** 对做机制可解释性研究的人来说，这类特征器输出的特征标签需要谨慎对待：2026 年 8 月 27 日的一篇 arXiv 分析发现，块稀疏特征器仍在一定程度上存在经典稀疏自编码器的失效模式，例如特征分裂与组合（tool-3-3）。该分析在评估可解释性时，是把数据集中的每个特征与相关性最高的单个块进行匹配（tool-3-2）。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/QwenLM/qwen-code/releases">Releases · QwenLM / qwen - code · GitHub</a></li>
-<li><a href="https://particula.tech/blog/cursor-vs-claude-code-2026-guide">Claude Code vs Cursor 2026 : Pricing, Agents and Which to Use</a></li>
-<li><a href="https://www.futureproofing.dev/resources/ai-native-team/claude-code-vs-cursor-agent-mode-2026">Claude Code vs Cursor Agent Mode 2026</a></li>
+<li><a href="https://huggingface.co/chanind-goodfire/bsf-olmo-3-1025-7b">chanind-goodfire/bsf-olmo-3-1025-7b · Hugging Face</a></li>
+<li><a href="https://huggingface.co/allenai/Olmo-3-1025-7B">allenai/Olmo-3-1025-7B · Hugging Face</a></li>
+<li><a href="https://arxiv.org/html/2608.27515">A Deeper Analysis of Block-Sparse Featurizers - arXiv.org</a></li>
+<li><a href="https://arxiv.org/abs/2608.27515">[2608.27515] A Deeper Analysis of Block-Sparse Featurizers</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-coding-agents`, `#multi-agent-orchestration`, `#open-source`, `#release-notes`, `#developer-tools`
+**标签**: `#interpretability`, `#sparse-autoencoders`, `#open-source-llms`, `#model-release`, `#mechanistic-interpretability`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [H3-Character-Sheet-Designer：ComfyUI 节点为 H3 生成多角度角色设定图](https://x.com/PeterZhaooo/status/2138840889145676144) ⭐️ 5.0/10
+### [聚合账号推介 MLX-Reason-CT：可在 Apple Silicon 本地运行的 CT 视觉语言模型](https://x.com/HuggingModels/status/2138680839638859989) ⭐️ 4.0/10
 
-ComfyUI 自定义节点 H3-Character-Sheet-Designer 面向角色原画流程，作者称它原生对接 MiniMax H3 的图像参考条件，可传入 1 张主角图加最多 3 张局部参考图，开启 Layout Image 引导后一次生成最多 13 个指定视图。按帖子的说明，在 v1.5.4 中打开输出尺寸旁的 Expressions 开关，可输出 3×2 排列的 6 种正面表情设定图；点开 Prompts 后点选对应位置的卡片，可单独修改并应用该格的提示词。作者称已针对短裙下摆高度与头饰一致性做过实测约束，但这些一致性效果属于作者自述，尚无独立验证。
+模型聚合账号 @HuggingModels 发文推介 MLX-Reason-CT，称这是一个面向医学影像的原生 MLX 视觉语言模型：输入 CT 扫描与文本提示，即可在 Apple Silicon 上完成推理，主打本地运行与隐私保护，并称其“已可用于 3D 医学 AI”。该帖只有一句宣传性描述并附带一个链接，没有给出基准测试、模型架构、训练数据或任何评估结果，因此“可用于 3D 医学 AI”属于发布方主张，而非已验证或独立测量的结论。
 
-twitter · PeterZhaooo · 1月1日 03:33
+twitter · HuggingModels · 12月31日 16:57
 
-**「背景」** H3-Character-Sheet-Designer 是 ComfyUI 的自定义节点包，其 GitHub 仓库说明它通过 MiniMax H3 的原生图像参考条件（image-reference conditioning）工作，可把一张角色图扩展为包含头部、全身等最多 13 个视图的设定表。该节点也被第三方 ComfyUI 节点与工作流目录收录，归入图像与设计类工具。
+**「背景」** 据 MedMLX 的 GitHub 仓库，MLX-Reason-CT 是 NVIDIA NV-Reason-CT 面向 Apple Silicon 的原生 MLX 移植版本，目标是在 Mac 上本地运行 3D CT 推理与报告生成（tool-1-3）。它以 PyPI 包 mlx-reason-ct 分发，可通过 \`from mlx\_reason\_ct import load\_model\` 加载（tool-1-2）；MedMLX 的文档说明其在设备端用 MLX 运行，并把结果写入 report/report.txt、report/model\_response.json 与 report/run.json，还可通过 anatomy\_region=abdomen 指定腹部 CT（tool-1-1）。
 
-**「影响」** 对准备试用的用户，前置条件是 ComfyUI 版本：第三方教程指出 MiniMax H3 Image Conditioning 节点与 2D ViT 图像 VAE 的支持是在较新的 ComfyUI 构建中才加入的，需要先更新 ComfyUI；同一教程还称 MiniMax H3 Image 所说的“4K”指原生 4096×4096（约 1678 万像素）的方形输出。
+**「对使用者的意义」** 对想在 Mac 上试用该模型的开发者来说，关键限制在于这条公告没有提供任何评估证据：医学 AI 的临床验证指的是确认系统在真实临床病例上准确、安全，而不只是在训练所用的整理数据集上表现良好（tool-3-3）。因此在其模型卡或论文给出此类证据之前，本地生成的 CT 报告只能视为未经临床验证的输出。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer">ukr8b3g-cmyk/ H 3 - Character - Sheet - Designer : Turn a reference ...</a></li>
-<li><a href="https://thereelstack.com/skills/h3-character-sheet-designer">H 3 Character Sheet Designer | ReelStack</a></li>
-<li><a href="https://stable-diffusion-art.com/minimax-h3-image/">MiniMax H 3 Image in ComfyUI : Native 16MP... - Stable Diffusion Art</a></li>
+<li><a href="https://medmlx.org/models/mlx-reason-ct/">MLX - Reason - CT on Apple Silicon — MedMLX</a></li>
+<li><a href="https://pypi.org/project/mlx-reason-ct/">mlx - reason - ct · PyPI</a></li>
+<li><a href="https://github.com/MedMLX/MLX-Reason-CT">GitHub - MedMLX/MLX-Reason-CT: Native MLX port of NVIDIA NV ...</a></li>
+<li><a href="https://nexusexpertresearch.co/blog/radiologists-in-ai-validation/">Radiologists in AI Validation : What the Work Involves</a></li>
 
 </ul>
 </details>
 
-**标签**: `#generative-ai`, `#comfyui`, `#image-generation`, `#open-source-tools`, `#character-design`
+**标签**: `#medical-imaging`, `#vision-language-models`, `#apple-silicon`, `#local-inference`, `#model-releases`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [X 账号汇总八条 AI 新闻：Optimus Gen 3、哈德威格–纳尔森证明与 River-1-Base](https://x.com/SeiraHisada/status/2138839416408056207) ⭐️ 5.0/10
+### [推文解读：大模型参数量的“零头”来自硬件对齐与词表](https://x.com/Rakel076/status/2138964442905780237) ⭐️ 4.0/10
 
-日本 X 账号 @SeiraHisada 于 2027 年 1 月 1 日转述了 XGBN AI 新闻晨报的八条内容，属于二手汇总，正文未附任何原始来源或链接。其中三条被作者自行标注了限制条件：特斯拉称 Optimus Gen 3 搬沙发、踢球、分拣等动作由机器人自身相机与机载计算完成而非远程操控，但长时间实运行中的失败率与生产率仍待验证；OpenAI 一个未公开的内部模型据称给出哈德威格–纳尔森问题「六色不可能」的证明，并公开了 Lean 形式化；River AI 发布 2.66 万亿参数、每 token 激活 528 亿参数的稀疏开放权重基座模型 River-1-Base，称由 4 人团队使用 2,304 块 NVIDIA GB300 训练约 60 天。其余五条为：Grok 5 在 Artificial Analysis 上取得 60 分（较 Grok 4.7 上升 25 分）、AA-Briefcase 1,822 Elo 居首，high 与 max 推理设置同为 60 分但每任务成本分别为 2.98 与 6.97 美元，且仍是申请制限量提供；FCC 据报批准 Starcloud 最多 8.8 万颗轨道 AI 数据中心卫星；OpenAI 披露 Codex 应用自 2026 年 6 月起在分析功能关闭时仍向服务器发送本地代码差异；RTX 3090 上量化 Qwen4-35B-A3B 配合 DFlash-2 先读生成在短代码测试中测得 358.82 tokens/s；以及视频制作智能体自我改进方法 Reelvolve。这些参数规模、评测分数与实测速度均转述自晨报，推文中没有可核查的原始出处，应视为待证实的厂商或开发者说法。
+一条中文推文提出解释：大模型参数量之所以常落在 7B、8B、32B、70B、671B 这类带“零头”的数字上，是因为隐藏层维度和注意力头数通常要取 128 或 256 的倍数、层数也要选便于多卡切分的数值，这些对齐硬件的维度相乘之后再叠加词表参数，总数就自然出现零头。推文以 DeepSeek 的 671B 模型为例，称其为 61 层、隐藏维 7168 的 MoE 结构，上百个专家模块合计 671B，推理时每个词元只唤醒其中约 37B。这是社交媒体上的科普性说法，推文本身未给出计算过程或引用来源，也未展开嵌入层填充、并行切分约束等更细的限制。
 
-twitter · SeiraHisada · 1月1日 03:27
+twitter · Rakel076 · 1月1日 11:43
 
-**「背景」** 哈德威格–纳尔森问题问的是：把无限平面染色、使相距恰好 1 个单位的两点不同色，最少需要几种颜色，外部资料把待定的答案范围描述为 5、6 或 7 色（tool-1-3）。关于 OpenAI 的 Lean 形式化，外部资料的描述是「证明五色不足、七色可行，且下界适用于任意染色、不假设可测性或连续性」，与推文中「证明六色不可能」的表述并不一致，需以论文原文为准（tool-1-1、tool-1-2）。River AI 官方页面把 River-1-Base 列为每 token 激活 528 亿参数、训练 15.42 万亿 token，前作为激活 233.5 亿参数的 River-0-Base，其 Hugging Face 模型卡也说明这是预训练基座检查点而非指令微调或对话模型，第三方报道另称其在 2,304 块 GB300 上达到 57.3% 的 MFU（tool-2-1、tool-2-3、tool-2-2）。
-
-**「影响」** 就 Starcloud 而言，FCC 的批准已获多家外媒证实：委员会授权其向轨道发射最多 8.8 万颗卫星组成太阳能供电、以激光星间链路互联的 AI 数据中心星座，Satellite Today 称这是继 SpaceX 百万颗卫星计划获批之后第二个获批准的轨道数据中心星座。不过正如推文本身强调的，获批只是许可层面的进展，发射成本、散热、太空垃圾与维护仍是决定该计划能否落地的未解问题。
+**「背景：671B 与 37B 的出处」** 推文举例的模型对应 DeepSeek-V3，其技术报告写明这是一个总参数 671B、每个词元激活 37B 的混合专家（MoE）语言模型（tool-1-2）；Ollama 的模型库条目也沿用同一组数字（tool-1-1）。理解“总参数”与“每词元激活参数”的区别，是看懂这条推文举例的前提。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://postcutoff.com/e/2026-10-06-openai-plane-not-five-colourable-hadwiger-nelson-claim/">Chromatic number of the plane is 6 or 7 , OpenAI claims ( Lean )</a></li>
-<li><a href="https://www.effortlessmath.com/blog/hadwiger-nelson-problem/">Hadwiger – Nelson Problem : How Many Colors Does It Take?</a></li>
-<li><a href="https://cairn-commons.com/problems/hadwiger-nelson-problem">Hadwiger – Nelson problem : is the plane 5, 6 or 7 -chromatic?</a></li>
-<li><a href="https://river.ai/river-1-base">Introducing River - 1 - Base : Beyond Frontier Efficiency — River</a></li>
-<li><a href="https://news.lavx.hu/article/river-1-base-packs-2-66t-parameters-into-52-8b-active-tokens-at-57-mfu">River - 1 - Base packs 2 . 66 T parameters into 52 . 8 B active ... | LavX News</a></li>
-<li><a href="https://huggingface.co/riverai-org/River-1-Base">riverai-org/ River - 1 - Base · Hugging Face</a></li>
-<li><a href="https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/">FCC approves Starcloud&#x27;s plan for 88,000 data center ...</a></li>
-<li><a href="https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers">FCC approves Starcloud’s 88,000-satellite orbital data center ...</a></li>
-<li><a href="https://www.satellitetoday.com/connectivity/2026/12/31/fcc-approves-starclouds-data-center-in-space-constellation-of-88000-satellites/">FCC Approves Starcloud’s Data Center in Space Constellation ...</a></li>
+<li><a href="https://ollama.com/library/deepseek-v3">deepseek - v 3</a></li>
+<li><a href="https://arxiv.org/abs/2412.19437">[2412.19437] DeepSeek - V 3 Technical Report</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI research`, `#formal mathematics`, `#humanoid robotics`, `#open-weight models`, `#news aggregation`
+**标签**: `#llm-architecture`, `#gpu-hardware`, `#mixture-of-experts`, `#deepseek`, `#explainer`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [用 Orca 编排 Claude Code、Codex 与 Gemini：四个默认设置建议关掉](https://x.com/kevin03578353/status/2138842593488482323) ⭐️ 5.0/10
+### [Rattlesnake 中文视频：LLM 沙箱独立实现 Solana SIMD-0676 的实验](https://x.com/RattleSnake_sol/status/2138963382728319096) ⭐️ 4.0/10
 
-开发者 @kevin03578353 分享了自己用 Orca 同时驱动 Claude Code、Codex 和 Gemini 时的配置经验，建议关掉协调 Bot 的四项默认行为：自动记忆维护与简单问答委托、新建 Bot 默认拥有的完全访问权限（改回请求批准）、后台定时空巡检与用完不关的子会话，以及在本地笔记本上跑通宵长任务。他描述的具体故障包括：只是问某段逻辑对不对，Bot 却改了半个目录；随口提一句旧稿可参考，派活时被写成必读第一条并绕开原有 SKILL.md 规则；空唤醒几十次可白烧两百多万 Token；几周不清理的 Worktree 能占掉十几 GB 硬盘；16GB 内存的笔记本开三四个重度会话就顶满，合盖后本地 Bot 也会停掉。帖子附了一份可直接写入协调 Bot 的 SOUL.md 规则模板，写明提问不等于修改许可、派单只原样传递用户原始要求与对应 SKILL.md 路径、涉及删除文件/合并分支/对外发帖/产生费用的操作一律停下等人工批准；作者还提到 Orca 1.4.329 新增了红绿修改预览、侧滑休眠与标记完成，并提醒改完权限要新开聊天窗口，旧会话仍是旧权限。需要说明的是，这些数字与故障描述来自个人使用记录，帖子未提供测量方法或基准数据。
+Solana 项目账号 RattleSnake\_sol 发布了一条本地化公告：为已有的实验视频配上普通话旁白与中文字幕，面向中文社区，并附上其开源的源代码、测试数据与研究结果链接。帖子复述了实验内容——在跨年夜，让两个 Claude 与一个 DeepSeek 在彼此隔离、无法联网的沙箱中，仅依据官方提案和项目方自己的引擎代码（未提供提案作者的原型代码）分别实现 Solana SIMD-0676 升级；项目方称 DeepSeek 用 24 分钟完成第一版，两个 Claude 在完全独立的情况下都提出了同一个疑问：验证者佣金到账的同时收款账户恰好在同一区块被关闭，这笔钱是否还在。按项目方自述，三套实现在 183 个自建测试网络上逐块比对：53 个常规场景的 535 个区块从第一版起结果完全一致，130 个边界场景在修复后有 120 个完全一致，最终三套实现分别通过了全部 259 份执行记录的检查；但其中一次三套实现生成了完全相同的区块，DeepSeek 版本仍藏有一个内存错误，只有项目方用 Lean 编写、经数学证明的检查器发现。项目方明确表示这仍是尚未经外部独立复核的实验，并邀请中文社区的开发者复现、挑战其结论；帖子末尾另附有一个 Solana 代币地址。
 
-twitter · kevin03578353 · 1月1日 03:39
+twitter · RattleSnake\_sol · 1月1日 11:39
 
-**「背景」** Orca 是一个让用户自带 Claude Code、Codex 等编码 agent 的桌面端多智能体编排工具，可在本机或远程机器上并行运行多个 agent，并支持 worktree、终端等能力；其仓库说明称可与 Remote Orca Server 配对、在 SSH 主机上工作，笔记本休眠时 agent 仍继续运行（tool-2-1）。帖子中的 SOUL.md 则是写给协调 Bot 的长期规则文件，用来约束它如何派单和改动文件。
+**「背景」** SIMD-0676 是 Solana 改进提案（SIMD）中的一份核心标准文档，标题为 On-Chain Epoch Stakes，作者为 sam0x17，公开状态仍为 Review（tool-2-1）。SIMD 文档描述的是对 Solana 协议的提议或已接受的变更（tool-2-3），提案文本本身并不等同于实现，这正是该实验试图检验的"同一份提案可能对应多种实现"的前提。
 
-**「对使用者的影响」** 对已经在用 Orca 的团队来说，可操作的改动是：把新建 Bot 的权限从完全访问切回请求批准、关掉自动记忆与委托、清理已合并的 Worktree（Orca 提供 worktree 方式启动独立 worker，会生成单独目录副本，tool-3-1），并在修改权限后新开聊天窗口，因为旧会话仍沿用旧权限。帖子给出的 Token 与磁盘、内存数字属于作者自述，不能当作通用基准，但权限默认值与会话不刷新这两点值得用户自行核对。
+**「影响」** 对中文开发者与 Solana 生态研究者而言，这次实验能否成立取决于是否可复现：项目方称源代码、测试数据与研究结果已开源并公开邀请质疑，但在外部独立复核完成之前，183 个测试网络、259 份执行记录以及"规范存在歧义"等结论只能视为项目方自述，不宜作为 Solana 升级决策或规范修订的依据。该团队本身从事形式化验证工作——Rattlesnake 是一个用 Rattle 编写、声称与形式化 sBPF 规范等价证明的 Solana sBPF 解释器，并与 Agave 4.3.2 做过对比测试、报告 0 差异（tool-3-1），作者为 Bastian Milan（tool-3-3）——这为"用 Lean 检查器发现内存错误"的说法提供了背景，但并不构成对该实验结论的验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/stablyai/orca">GitHub - stablyai/ orca : Orca lets you run a fleet of bots with your own...</a></li>
+<li><a href="https://app.vx.tools/simd/676">Solana SIMD - 0676 : On-Chain Epoch Stakes: status and activation</a></li>
+<li><a href="https://simd.live/">SIMD — Solana Improvement Documents</a></li>
+<li><a href="https://rattlesnake.codes/">rattlesnake : a proved Solana sBPF interpreter</a></li>
+<li><a href="https://devrels.xyz/articles/rattlesnake-proved-solana-sbpf-interpreter">Rattlesnake : a Solana sBPF interpreter written in Rattle ... | devrels.xyz</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-coding-agents`, `#agent-orchestration`, `#developer-tooling`, `#llm-agents`, `#configuration-hardening`
+**标签**: `#solana`, `#formal-verification`, `#llm-agents`, `#differential-testing`, `#promotional-content`
 
 ---
 
 <a id="item-tech-news-13"></a>
-### [MLX-Reason-CT：可在 Apple Silicon 本地运行的 CT 视觉语言模型](https://x.com/HuggingModels/status/2138680839638859989) ⭐️ 4.0/10
+### [开发者称本地 Qwen 32B 把批处理月成本从 620 美元降到 40 元](https://x.com/XiaotiaoWang/status/2138964498136310240) ⭐️ 4.0/10
 
-账号 @HuggingModels 发推宣布 MLX-Reason-CT，称这是一个面向医学影像的原生 MLX 视觉语言模型，可接收 CT 扫描与文本提示，并在 Apple Silicon 上本地完成推理。推文本身没有给出模型规模、架构说明、训练数据、基准测试或任何评测结果，
+一位开发者称，其后台一条每天批处理 2 万条长网页提取与标签归类的定时管道，原先调用云端中档模型每月固定支出 620 美元；2027 年初他花 2.2 万元买入一台二手 M2 Max、64GB 统一内存的 Mac Studio，在本地以 4bit 量化运行 Qwen 32B 并发改跑该任务。按他的自述，跑满一个月核对后准确率与云端持平，月成本降到不足 40 元电费，约五个月收回整机成本。该帖没有给出吞吐、延迟或评测方法，"准确率持平"是作者自述而非可复现的测量结果，属于个案经验而非经过验证的结论。
 
-twitter · HuggingModels · 12月31日 16:57
+twitter · XiaotiaoWang · 1月1日 11:44
 
-**「背景」** 根据检索到的项目仓库信息，MLX-Reason-CT 是 NVIDIA NV-Reason-CT 的原生 MLX 移植版本，目标是让 3D CT 推理与报告生成在 Mac 上本地运行。项目页面描述其功能为：针对胸部或腹部 CT 体积生成结构化报告，或就该影像回答问题。推文并未提及这些上游来源与具体功能范围。
+**「背景」** 把 32B 级模型搬到本地跑，前提是统一内存装得下量化后的权重。已有面向 Apple M2 Max 64GB 的部署教程给出以 MLX 4bit 运行 Qwen3-32B 的配置：约需 19GB 空闲磁盘（GGUF Q4\_K\_M 路径约 20GB），系统要求 macOS Sonoma 14 或 Sequoia 15 及以上、Python 3.10 以上。
 
-**「使用限制」** 对开发者来说，本地运行意味着 CT 数据不必上传云端，但由于该公告未提供任何评测或验证证据，它目前只能被视为实验性工具而非临床可用方案。作为对照，用于分析 CT 影像的临床决策支持软件在美国需要经 FDA 许可后方可上市，AI 医疗器械整体也处于 FDA 监管框架之下，因此不应把这类开源模型的输出直接用于诊断判断。
+**「影响」** 对考虑同样替换的团队，帖中"五个月回本"完全取决于机器成交价：第三方二手估价把 M2 Max 64GB Mac Studio 的合理价定在约 2,000 美元（区间 1,700–2,350 美元，截至 2026-07-26），而苹果官方翻新渠道的 M2 Max Mac Studio（12 核 CPU、30 核 GPU）标价 20,999 元，因此回本周期需按实际买入价重算。加上原帖未提供吞吐与延迟数据，要判断本地方案能否承接每天 2 万条的批量负载，仍需自行压测。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://github.com/MedMLX/MLX-Reason-CT">GitHub - MedMLX/MLX-Reason-CT: Native MLX port of NVIDIA NV ...</a></li>
-<li><a href="https://github.com/MedMLX/MLX-Reason-CT/tree/main">GitHub - MedMLX/mlx-reason-ct: 3D CT reports and question ...</a></li>
-<li><a href="https://medmlx.org/models/mlx-reason-ct/">MLX-Reason-CT on Apple Silicon — MedMLX</a></li>
-<li><a href="https://www.fda.gov/news-events/press-announcements/fda-permits-marketing-clinical-decision-support-software-alerting-providers-potential-stroke">FDA permits marketing of clinical decision support software for... | FDA</a></li>
-<li><a href="https://www.pew.org/en/research-and-analysis/issue-briefs/2021/08/how-fda-regulates-artificial-intelligence-in-medical-products">How FDA Regulates Artificial Intelligence in Medical Products</a></li>
+<li><a href="https://smeltcore.com/recipes/qwen3-32b-m2-max/">Qwen 3- 32 B on Apple M 2 Max : 32 B local chat with MLX 4 - bit in 64 GB ...</a></li>
+<li><a href="https://siliconcomps.com/mac/mac-studio-m2-max-64gb/">Mac Studio M2 Max (64GB) price: used market value</a></li>
+<li><a href="https://www.apple.com.cn/shop/product/g17z5ch/a">翻新 Mac Studio Apple M2 Max 芯片 (配备 12 核中央处理器和 30 核图...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#medical-imaging`, `#vision-language-models`, `#MLX`, `#Apple-Silicon`, `#model-releases`
+**标签**: `#local-llm-inference`, `#cost-optimization`, `#mlops`, `#model-quantization`, `#apple-silicon-hardware`
 
 ---
 
 <a id="item-tech-news-14"></a>
-### [转述型 AI 日报：Codex 遥测争议、Qwen-Audio-4 与 Grok 5 内测](https://x.com/KevinDominRiq/status/2138840498093629797) ⭐️ 4.0/10
+### [Qwen-Image-3.5 发布：宣称百次编辑不失真，但仅 API 无权重](https://x.com/mavic_ai/status/2138962461940433161) ⭐️ 4.0/10
 
-一条 12 月 31 日的西语 AI 摘要推文把多条消息打包转述：OpenAI 确认 Codex 在关闭分析功能后仍上传本地代码改动（推文称缺陷自 6 月起存在，现已停用并在服务器端丢弃事件）；Qwen 发布 Qwen-Audio-4 的三个语音模型，Live 按每秒活跃 0.00065 美元计费、ASR 支持 153 种语言、TTS 支持 138 种；Grok 5 向部分用户开放内测。推文还列出 Claude Desktop 被审计发现 14 次向 Sift 的请求（12 月的 11 次含账户标识符）、ChatGPT Desktop 26.1218.102019 版在训练与分析均关闭时每条消息上传最多 1 MiB 明文 Git 差异，以及 Claude Opus 5.6 与 Sonnet 5.6 回复变短、信息量下降等条目。需要注意的是，这条推文没有给出任何一手来源、链接或测试方法，Qwen 与 Grok 部分在原文中还被截断，其中的数字、排名与厂商声明都只能视为未经核实的转述。
+阿里巴巴发布了面向长编辑链路的图像模型 Qwen-Image-3.5。据推文转述的官方说法，该模型可在 100 次以上的连续编辑中保持像素级细节，最多接受 10 张参考图，并能输出透明背景。推文同时强调，该模型目前仅通过 API 提供，没有开放权重，也尚无独立基准测试——这些都是厂商宣称，未经第三方验证。
 
-twitter · KevinDominRiq · 1月1日 03:31
+twitter · mavic\_ai · 1月1日 11:36
 
-**「背景」** 其中 Codex 遥测这一条有外部佐证：据相关报道，OpenAI 的 Tibo Sottiaux 在 12 月 31 日确认，一个 6 月引入的缺陷让 Codex 桌面端在用户关闭分析后仍把本地代码改动发送到服务器，OpenAI 已停用该功能并改为在服务器端丢弃收到的上报。openai/codex 仓库的 issue \#71902 中，也有用户在关闭分析的情况下检查桌面版实际发送的内容，并提到 11 月一份独立审计识别出 Git diff 分析事件。
+**「背景」** Qwen-Image 是阿里巴巴的通义千问图像模型系列，3.5 版本主打多轮编辑一致性。第三方推理平台已经上线该模型的接口：fal.ai 的页面列出 Qwen Image 3.5 Edit 支持文字指令加 1 至 10 张参考图、最高 4.2 百万像素分辨率、迭代编辑、透明背景以及单次最多 6 张输出；WaveSpeed 的报价为每次运行 0.02 美元起；ToAPIs 的说明则称其支持原生 RGBA 透明 PNG 输出和 1K/2K 分辨率档位。
 
-**「影响」** 对开发者而言，Grok 5 的内测并非公开可用：SpaceX 已开放申请入口，官方文档以 grok-5-beta 模型标识说明访问方式、推理强度设置、API 用量与促销定价，接入前需要先取得资格。另有资料称截至 2026 年 11 月 Grok 5 仍处于训练阶段、xAI 未公布官方基准结果，因此该摘要中列出的 Artificial Analysis 分数暂时无法从官方渠道核实。
+**「影响」** 对需要私有化部署或自行微调的团队而言，仅 API 提供意味着无法在本地运行该模型；在缺少独立评测的情况下，“百次编辑保持像素级细节”只能靠自建测试来验证，正如推文建议的十次编辑实测。作为对照，早期 Qwen-Image 曾随技术报告在 GEdit、ImgEdit、GSO 等公开图像编辑基准上给出评测结果，因此一份可比的 3.5 评测是判断该宣称的关键依据。另有第三方评论文章指出，Qwen 的声誉部分建立在其开放权重路线之上，这与 3.5 的闭源 API 供给方式形成对比。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blog.gridinsoft.com/codex-sent-code-analytics-off/">OpenAI Confirms Codex Sent Code With Analytics Off</a></li>
-<li><a href="https://www.kucoin.com/news/flash/openai-s-codex-sent-private-code-to-servers-despite-analytics-disabled">OpenAI &#x27;s Codex Sent Private Code to Servers Despite Analytics ...</a></li>
-<li><a href="https://github.com/openai/codex/issues/71902">Codex Desktop sends raw Git diffs to analytics with analytics ...</a></li>
-<li><a href="https://grokipedia.com/page/Grok_5">Grok 5 — Grokipedia</a></li>
-<li><a href="https://docs.grok.com/developers/grok-5-beta">Grok 5 Beta | SpaceXSI Docs</a></li>
-<li><a href="https://9to5mac.com/2026/12/31/grok-5-beta-access/">Grok 5 beta launches with faster replies in Grok Bot - 9to5Mac</a></li>
+<li><a href="https://fal.ai/models/alibaba/qwen-image-3.5/edit">Qwen Image 3 . 5 Edit ( Image to Image ) API on fal</a></li>
+<li><a href="https://wavespeed.ai/models/alibaba/qwen-image-3.5/edit">Qwen Image 3 . 5 Edit API | WaveSpeed</a></li>
+<li><a href="https://toapis.com/model-guide/qwen-image-3-5">Qwen Image 3 . 5 API – Consistent Editing , 10 Refs &amp; Native... | ToAPIs</a></li>
+<li><a href="https://genlovers.com/models/qwen-image-3">Qwen-Image-3.0: the open-weight champion that went behind a ...</a></li>
+<li><a href="https://arxiv.org/html/2508.02324v1">Qwen-Image Technical Report - arXiv.org</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-news-digest`, `#privacy`, `#telemetry`, `#developer-tools`, `#voice-ai`
+**标签**: `#image-generation`, `#qwen`, `#alibaba`, `#model-release`, `#open-weights`
 
 ---
 
 <a id="item-tech-news-15"></a>
-### [Unsloth Creative Studio：本地多模态生成与 GGUF 安全扫描](https://x.com/GlobalFeedAI/status/2138839878724993121) ⭐️ 4.0/10
+### [PewDiePie 的 Ajax 本地模型：Qwen 3.5 9B 微调，GAIA 分数系自报](https://x.com/petercat721/status/2138961919549509781) ⭐️ 4.0/10
 
-聚合账号 GlobalFeedAI 称 Unsloth AI 推出了 Creative Studio，一个在本地运行的图像、视频与音频生成应用，模型下载完成后即可离线使用，无需账号或上传。推文列出的功能包括圈选图片局部并输入修改指令、把照片转成带匹配声音的视频、根据几个词写歌并分离人声与鼓点，以及在拥有授权的前提下克隆声音；提到的模型有 FLUX-3、Qwen-Image-2.1、LTX-2.5 和 Kokoro，新的 Windows 与 Linux 安装不再需要 PyTorch。推文还强调一个 GGUF 安全扫描器：模型加载前会检查文件内的聊天模板和隐藏程序，可疑代码行会展示给用户，而既能下载又能执行内容的模板会被拦截。该推文来自聚合账号，未提供基准测试、架构细节或代码，其中的模型名称与功能描述无法从现有材料中独立验证。
+一条 X 帖子转述了 PewDiePie 发布的 Ajax——一个基于 Qwen 3.5 的 9B 参数微调模型，GGUF 文件最小 5.8 GB，采用 Apache 2.0 许可，可在本地硬件上运行，并为其自建的 Odysseus 应用打造。帖子列出的 GAIA 分数（基座模型在 OpenClaw 中 26.2、基座模型在 Odysseus 中 39.7、Ajax 在 Odysseus 中 54.7）被明确标注为发布者自报，未附评测方法、训练数据或测试条件。帖子还称该模型移除了拒绝行为（refusal behavior）。
 
-twitter · GlobalFeedAI · 1月1日 03:28
+twitter · petercat721 · 1月1日 11:33
 
-**「背景」** Unsloth 此前的定位是本地模型的运行与训练工具，其官网现在把 Creative Studio 描述为在自己的电脑上生成图像、视频和音频的一体化功能，并把 Unsloth Desktop 定位为可在 Mac、Windows 和 Linux 上运行、训练和连接文本、图像、视频、音频模型的本地 AI 工作区（tool-1-1）。搜索结果还显示 Unsloth 发布过一段介绍 Creative Studio 的视频，标注日期为 2026 年 12 月 30 日，标题强调图像、音频和视频 100% 本地生成（tool-1-3）。
+**「背景」** Ajax 并非这条推文当天的新发布：外部报道显示它于 2026 年 10 月初上线，官方页面把发布时间定在 2026 年 10 月 3 日（tool-1-2、tool-1-3）。其 Hugging Face 仓库将 Ajax 描述为面向网页搜索与智能体任务微调的 Qwen 3.5 9B，并称它最适合通过 Odysseus 运行（tool-1-1）。因此这条 2027 年 1 月的帖子属于对既有发布的转述，而非首发公告。
 
-**「影响」** GGUF 扫描器针对的是一类已有公开记录的风险：Pillar Security 在 2025 年 7 月发表的研究表明，GGUF 模型文件内附带的聊天模板可被修改以形成推理期后门，攻击不需要训练权限、基础设施控制或运行时漏洞利用（tool-3-2）；相关研究还指出，分发带有恶意修改模板的模型即可植入推理期后门，而无需改动模型权重、污染训练数据或控制运行时基础设施（tool-3-1），JFrog 的安全研究则描述了通过元数据提取来判定 GGUF 文件中是否存在恶意 Jinja2 模板的做法（tool-3-3）。对下载第三方 GGUF 模型的用户来说，加载前的模板检查是一道有价值的防线，但推文没有说明扫描器的检测方式、覆盖的模型格式或误报情况，因此开发者仍应自行核验所下载模型的模板内容。
+**「影响」** 想据此评估模型的开发者不能把这些分数跨框架直接比较：同一个基座模型在 OpenClaw 中得 26.2、在 Odysseus 中得 39.7，而 OpenClaw 是一个通过大语言模型驱动计算机、以消息平台为主要交互界面的开源智能体框架（tool-3-1、tool-3-2），说明智能体脚手架本身就会明显改变测得分数。帖子中唯一可比的对照是 Odysseus 环境内的 39.7 与 54.7，且两者均为发布者自报。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://unsloth.ai/">Unsloth - Run and Train Models Locally</a></li>
-<li><a href="https://www.youtube.com/watch?v=YIaqW9fhLrY">Meet Unsloth Creative Studio - YouTube</a></li>
-<li><a href="https://arxiv.org/html/2602.04653">Inference-Time Backdoors via Chat Templates: From LLM Supply ...</a></li>
-<li><a href="https://www.pillar.security/blog/from-discovery-to-large-scale-validation-chat-template-backdoors-across-18-models-and-4-engines">From Discovery to Large-Scale Validation: Chat Template ...</a></li>
-<li><a href="https://research.jfrog.com/model-threats/gguf-ssti/">GGUF-SSTI - JFrog Security Research</a></li>
+<li><a href="https://huggingface.co/pewdsiepie/Ajax-9B">pewdsiepie/Ajax-9B · Hugging Face</a></li>
+<li><a href="https://interestingengineering.com/ai-robotics/pewdiepie-ajax-ai-model-local-pc-openai-ban">PewDiePie launches AJAX AI model after an alleged ban by OpenAI</a></li>
+<li><a href="https://www.popularai.org/p/pewdiepie-ajax-ai-model">Ajax local AI: PewDiePie’s 9B Odysseus model explained ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/OpenClaw">OpenClaw - Wikipedia</a></li>
+<li><a href="https://openclaw.ai/">OpenClaw — Open -Source AI Assistant</a></li>
 
 </ul>
 </details>
 
-**标签**: `#generative-ai`, `#local-inference`, `#open-source`, `#ai-tooling`, `#model-security`
+**标签**: `#local-ai`, `#open-weights-models`, `#fine-tuning`, `#self-reported-benchmarks`, `#ai-safety`
 
 ---
 
 <a id="item-tech-news-16"></a>
-### [开源项目 ai-pose-gallery-zh：AI 角色参考图库与合成工作台](https://x.com/dongps88/status/2138839379149804000) ⭐️ 4.0/10
+### [推文称 CMU「潜空间编程」不改权重提升视频模型物理表现，来源待核实](https://x.com/xiangxiang103/status/2138960930436202735) ⭐️ 4.0/10
 
-作者 dongps88 发帖介绍开源项目 ai-pose-gallery-zh（AI 姿态参考与合成工作台），面向需要为 AI 角色图收集三视图、姿势与服装参考的创作者。按帖子描述，该项目以 MIT 协议发布，技术栈为 TypeScript + React 19 + Tailwind 4 + Vite 8，前端使用 TanStack Router/Query 与 IndexedDB，部署在 Cloudflare Pages/Workers，支持中文、English、ไทย、한국어 四种语言；数据侧包含 7,162 条参考数据与 14,022 张本地高清图，分为 1,000 张角色设定卡、1,439 张姿势深度图、3,224 套服装和 1,499 张 CC0 1.0 人像四个图库。帖子还称其 /studio 工作台可把人像、服装、姿态或角色卡与姿态拼进同一张参考图，并接入 Google Gemini、OpenAI GPT Image、阿里通义 Qwen、字节 Seedream 与本地 ComfyUI 五套生图接口，同一仓库另提供四个 ComfyUI 节点和一个无需 API Key 的远程 MCP 服务（八个工具）。需要说明的是，1.3 万 GitHub Star、各项数据量与模型名称均为作者自述，帖子本身没有提供可核验的评测或第三方证据。
+一条中文推文声称，CMU 研究者提出「潜空间编程」（Latent Space Programming）：让语言模型在视频生成过程中写代码，直接读写底层模型正在计算的内部潜变量，从而在不改动任何权重的情况下改变输出行为。推文给出的数字包括：MiniMax-H3 在 Physics-IQ Verified 图生视频测试中裸跑 39.8%，由「Sol 6.2」编写程序后升至 61.1%、由「Astra 6.3」升至 64.9%，并称此前最高分为 Cosmos3-Super 的 55.1%；视频生视频从 47.9% 升至 72.2%，另一项物理测试从 54.9% 升至 70.5%。推文只附了一个短链接，没有论文、作者或项目页面，所涉及的模型与基准名称也无法从现有材料中核实，因此这些分数应视为未经证实的说法，而非已发表或可复现的测量结果。
 
-twitter · dongps88 · 1月1日 03:27
+twitter · xiangxiang103 · 1月1日 11:30
 
-**「背景」** ControlNet 一类的工作流通常用深度图（Depth）作为姿势条件输入，因此图库若同时提供姿势白模与一一对应的深度图，就能直接接入条件控制，而不必手动制作。2026 年 11 月的介绍文章已报道过该项目，称其整合 6,162 条中文数据，含 1,439 组姿势白模与深度图、3,224 套服装和 1,499 位人像，并提供 Web 合成台与 ComfyUI 插件（tool-1-1）。另有资料指出它整合了原作者ギア（@giaaibusi）的日文参考站以及 taki\_auto 的 CharaDB、wquguru/shisei 的中国历代服装资料（tool-1-2），一篇评测则把它定位为“素材数据 + 双端接线样本”，而不是自研的生图模型（tool-1-3）。
+**「背景」** 扩散类视频模型在生成过程中会经过一系列中间潜变量张量；推文强调这与「让 AI 写代码调用视频 API」不同——后者面对的是黑盒接口，只能通过提示词影响结果，而潜空间编程要求能在生成中途读写模型内部状态。推文把 Physics-IQ 当作衡量生成视频物理合理性的基准来引用。另有一条俄语帖子同样提到 MiniMax-H3 在 Physics-IQ 图生视频测试中从 39.8% 升至 64.9%，但两者都不是原始论文或实验记录。
 
-**「使用影响」** 对准备接入的开发者，实际门槛在素材与合规而非代码：仓库和发布包不含图片，图片来自 Giia、taki\_auto、CharaDB 等原作者，Qwen 与豆包走代理需自行配置路由，NSFW 过滤与生成内容合规由使用者自己把关。帖子列出的 gemini-3.1-flash-image-preview 与 Google 文档中的 Gemini 3.1 Flash Image 相对应，后者被定位为 Gemini 3 Pro Image 的高效率版本，可作为配置该接口时的模型选择参考（tool-3-2）。
+**「影响」** 按推文自述的前提，这套方法要求能实时读写模型生成时的内部状态，因此只适用于可以自行运行、可以插桩的开源权重模型；只有提示词接口的闭源 API 无法照此改造。推文也承认这些结果是在高强度推理、最多迭代 5 轮的条件下取得的——模型虽未重训，但额外的推理算力与时间成本是实打实的开销。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://cloud.tencent.com/developer/article/2781826">AI 绘画姿势参考难找？开源中文图库 6162 条数据，ComfyUI 插件直连生...</a></li>
-<li><a href="https://skills.tenten.co/docs/skills-atlas-ai-pose-gallery-zh">AI Pose Gallery 中文版使用手册：三合一角色参考图库与 ComfyUI 合成...</a></li>
-<li><a href="https://juejin.cn/post/7704869487623634987">【开源评测】AI Pose Gallery 中文版：图库、生成工作台与 ComfyUI 接...</a></li>
-<li><a href="https://ai.google.dev/gemini-api/docs/models/gemini-3.1-flash-image">Gemini 3.1 Flash image | Gemini API | Google AI for Developers</a></li>
+<li><a href="https://max.ru/channel_qubx/AaLNWDMyVic">Метод Latent Space Programming от исследователей CMU ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI image generation`, `#open source tools`, `#ControlNet`, `#generative AI tooling`, `#developer tooling`
+**标签**: `#latent space editing`, `#video generation`, `#LLM code generation`, `#unverified benchmark claims`, `#open source models`
 
 ---
 
 <a id="item-tech-news-17"></a>
-### [AI 动态汇总：Qwen-Audio-4 音频模型、Grok 5 内测与美两州新规生效](https://x.com/hidenova_/status/2138839133900673450) ⭐️ 4.0/10
+### [离线 14B 模型执行企业规则：自报 5 场景零违规](https://x.com/OharaNiko/status/2138960068980994116) ⭐️ 4.0/10
 
-日本账号 @hidenova\_ 在 2027 年 1 月 1 日的日文帖中汇总了四条 AI 动态：Qwen 的 Qwen-Audio-4 音频模型把全双工对话、153 语言转写（含说话人分离）和可指定情感与语气的语音合成合到了一起；Grok 5 开始向部分用户开放 beta；加州与科罗拉多州关于自动决策和聊天机器人的规则同日生效；以及针对 Claude Desktop 检查用户设备行为的拟议集体诉讼。其中 Grok 5 的性能说法来自马斯克本人在其 X 账号上的表述——他称新模型在 Tesla、SpaceX 相关实务基准上超过已发布的主要模型，并据此定名 Grok 5，这属于自述而非独立测得的结果，该帖也未说明 beta 何时向普通用户扩大。Claude Desktop 一案同样只是原告律所的说法：诉状于 12 月 30 日提交至加州的一家联邦法院，指称在 12 月 15 日至 27 日的测试中未经许可检查用户设备，法院既未认证集体资格，也未作出任何判断。
+一条推文转述了一个本地化项目：在 48GB 内存的 Mac 上完全离线运行 Qwen 2.5 14B，用「核心铁律常驻内存、合同条款按需检索、折扣上限这类硬约束在工具调用处直接拦截、规则冲突时停下交人工」的方式执行企业制度，而不是把整套规则塞进提示词。按该项目仓库记录的 5 个场景，这种做法违规为零、耗时 16.6 秒、每轮只传 305 字节；推文给出的对照是传统提示词硬塞方式合规率 33%、越权 3 次、耗时 37.4 秒。这些数字均为作者自报，样本只有 5 个场景，推文本身也没有给出架构细节或方法说明，作者同时承认这只是 Mac 上的验证原型。
 
-twitter · hidenova\_ · 1月1日 03:26
+twitter · OharaNiko · 1月1日 11:26
 
-**「背景：Qwen-Audio-4 的构成」** Qwen-Audio-4 并非单一模型，而是由三个独立模型组成：Qwen-Audio-4-Live 负责实时全双工对话，Qwen-Audio-4-ASR 负责转写，Qwen-Audio-4-TTS 负责语音合成，三者均通过托管 API 提供，其中 Live 的定价为每分钟 0.039 美元。官方文档称 ASR 可识别 153 种语言，TTS 覆盖 138 种语言，并可分别独立控制音色与说话风格。
+**「背景」** Qwen 2.5 是阿里巴巴发布的模型系列，参数规模从 0.5B 到 72B，同时提供基座模型与指令微调模型。14B 属于其中适合本地部署的中等档位，有部署指南称在 Q4\_K\_M 量化下约需 9GB 显存即可运行，这也是这类模型能在单台 Mac 上离线跑通的前提。
 
-**「影响：两州合规节点已落地」** 对在这两个州运营的产品团队而言，合规节点已经生效而非停留在提案阶段：第三方梳理显示，科罗拉多 AI 法 SB 24-205 原定 2026 年 6 月 30 日生效，现由 SB 26-189 替代并自 2027 年 1 月 1 日起适用，内容涉及高风险系统的合理注意义务、州总检察长执法以及 AI 披露要求；加州一侧则被列为 SB 942（AI Transparency Act）。这意味着在加州、科罗拉多州部署招聘、信贷等自动决策系统或面向消费者的对话式 AI 的团队，需要确认相关披露与义务已经就位。
+**「影响」** 该项目体现的思路是把策略执行放在模型之外，与 NVIDIA NeMo Guardrails 等开源护栏框架的做法一致——在执行前校验工具名与参数 schema、按工具应用策略再决定是否放行。对开发者的具体含义是：要复现「硬规矩卡死在工具门口」的效果，agent 的动作必须经过一个可拦截的工具层；仍靠提示词约束、或允许模型直接执行动作的系统需要先补上这一层。但 5 个自报场景不足以作为选型或合规依据。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts/">Alibaba Qwen Releases Qwen - Audio - 4 Live, ASR and TTS Voice...</a></li>
-<li><a href="https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/">Qwen - Audio - 4 Arrives With Full - Duplex Voice and Background Tasks</a></li>
-<li><a href="https://docs.qwencloud.com/models/qwen-audio-4-tts">qwen-audio-4-tts - QwenCloud</a></li>
-<li><a href="https://chatbotlaws.com/colorado-ai-act/">Colorado AI Act ( SB 24 - 205 ): Status, Duties, Chatbots</a></li>
-<li><a href="https://claudewatermark.org/blog/us-ai-disclosure-laws">US AI Disclosure Laws: California SB 942 , Colorado , Utah</a></li>
-<li><a href="https://revrf.ai/colorado-ai-act/">The Colorado AI Act , Rewritten | Revrf</a></li>
+<li><a href="https://huggingface.co/Qwen/Qwen2.5-14B-Instruct">Qwen/Qwen2.5-14B-Instruct · Hugging Face</a></li>
+<li><a href="https://aicomputerguide.com/models/qwen2.5-14b/">Qwen 2.5 14B Local Setup Guide &amp; Hardware Requirements</a></li>
+<li><a href="https://github.com/NVIDIA-NeMo/Guardrails">GitHub - NVIDIA- NeMo / Guardrails : NeMo Guardrails is an...</a></li>
+<li><a href="https://docs.nvidia.com/nemo/guardrails/home">NVIDIA NeMo Guardrails Library</a></li>
 
 </ul>
 </details>
 
-**标签**: `#ai-news-roundup`, `#speech-models`, `#ai-regulation`, `#litigation`, `#llm-releases`
+**标签**: `#local-llm`, `#llm-agents`, `#guardrails-and-policy-enforcement`, `#prompt-engineering`, `#edge-inference`
 
 ---
 
 <a id="item-tech-news-18"></a>
-### [Agnes 3.1 放出 BF16 权重：Flash 与 Pro 均为多模态 MoE](https://x.com/genoneai/status/2138838640931623180) ⭐️ 4.0/10
+### [Qwen Code v0.36.0 收紧只读命令审批与路径限制](https://x.com/likehua/status/2138959877972349287) ⭐️ 4.0/10
 
-Agnes AI 放出 Agnes 3.1 系列的 BF16 权重，Pro 与 Flash 两款均为多模态 MoE 模型。Flash 语言模型为 42B 总参数、4.4B 激活，采用 Apache 2.0 许可，标称百万上下文，官方称在 DeepSWE 1.1 上得 73.45；Pro 为 147B 总参数、8.3B 激活，需 345GB 显存起步，许可为 Qwen Community License 1.0。这些规格来自 @genoneai 的推文转述，未附模型卡或官方链接，DeepSWE 分数为厂商自报，参数规模与上下文长度均未经独立核实。
+据 @likehua 转述的更新日志，阿里通义千问于 1 月 1 日 15:03 发布开源 AI 编程 CLI Qwen Code v0.36.0，重点是权限与沙箱收紧：只读命令若带不认识的参数、或读取工作区与产品目录之外的路径，需要先获得批准；Auto 模式按真实搜索目录判定，~ 简写、软链接和外部 Shell 工作目录都算在内，一次性运行未指定审批模式时默认进入 Ask Permissions 逐条判定。该版本还让 Web Shell 的运行时重载把权限、工具、钩子等变更应用到已打开的 ACP 会话，托管会话则可在输入框预览并切换推理强度、开关 thinking。安全方面，依赖 ws 升到 7.5.16 与 8.23.4，Swarm 的 diff/patch 拒绝尾斜杠和 glob 路径，以避免目录路径把子树和嵌套软链接带进工作树；官方称无已知破坏性变更，推文也未提及价格变化。以上细节来自推文对更新日志的转述，尚未与官方发布说明逐条核对。
 
-twitter · genoneai · 1月1日 03:24
+twitter · likehua · 1月1日 11:25
 
-**「背景：MoE 参数口径与 Qwen 许可继承」** MoE 模型通常分开标注“总参数”和“每 token 激活参数”：以 Qwen 3.8-Flash-Next 为例，其 125B 总参数每 token 仅激活 6B，路由到 512 个专家，因此单 token 计算量接近小模型（tool-2-3）。Agnes 此前的 Agnes-3.0-Qwen 是对 Qwen/Qwen3.8-Flash-Next 做后训练得到的衍生模型，权重及继承的上游产物按 Qwen Community License 1.0 分发（tool-2-2），这解释了本次 Pro 版本为何沿用同一许可证。
+**「背景」** Qwen Code 是面向终端、IDE 与桌面的开源 AI 编程智能体，自 v0.1 起停止与上游同步、转为独立开发，作为多协议、多平台的智能体框架并深度集成通义千问等模型。其 GitHub Releases 页面同时记录正式版本与 nightly 构建（例如 2027 年 1 月 1 日的 v0.35.1-nightly），本次 v0.36.0 属于该持续发布节奏中的一次点版本更新。
 
-**「对部署与选型的实际影响」** Flash 已上架 Hugging Face（Agnes-AI/Agnes-3.1-Flash），其模型卡自带的评测快照覆盖 11 项基准，DeepSWE 1.1 为 73.5、HLE-Diamond 23.8、GPQA-Diamond 85.9（tool-3-1）；其中 HLE-Diamond 仅 23.8，提示高难度知识类任务仍是短板，而 DeepSWE 分数与推文中的 73.45 一致但同属模型卡自报数据。需要注意的是，DeepSWE 1.1 是 Datacurve 于 2026 年 6 月修订的执行与评分方式，在干净隔离环境中对提交的代码打分以提高可复现性（tool-3-2, tool-3-3），因此该分数只能与同样采用 v1.1 设置的结果比较。对多数团队而言，Pro 的 345GB 显存门槛与 Qwen Community License 1.0 条款意味着本地部署和商用前需先做许可与硬件评估，而 Flash 的 Apache 2.0 许可在合规上更宽松。
+**「影响」** 升级到 v0.36.0 会一并带上 ws 7.5.16 与 8.23.4 所修复的 CVE-2026-162251：该问题可使接收进程的事件循环被阻塞数秒并造成拒绝服务，官方修复版本为 5.2.10、6.2.9、7.5.16 和 8.23.4，仍停留在旧版 ws 的部署需要自行核对依赖版本。另一方面，只读命令的审批范围扩大后，涉及工作区外路径或未知参数的读取会新增确认提示，而推文提到一次性运行若未指定审批模式会默认进入 Ask Permissions，因此无人值守的调用需要显式指定审批模式。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://pirateface.co/Agnes-AI/Agnes-3.0-Qwen">Agnes -AI/ Agnes - 3 .0- Qwen · Pirate Face</a></li>
-<li><a href="https://ollama.com/library/qwen3.8-flash-next:125b-a6b-bf16">qwen 3.8- flash -next:125 b -a6 b - bf 16</a></li>
-<li><a href="https://huggingface.co/Agnes-AI/Agnes-3.1-Flash">Agnes -AI/ Agnes - 3 . 1 - Flash · Hugging Face</a></li>
-<li><a href="https://deepswe.datacurve.ai/blog/deepswe-v1-1">DeepSWE v 1 . 1 - A revision of DeepSWE v1</a></li>
-<li><a href="https://www.llmreference.com/benchmark/deepswe-1-1">DeepSWE 1 . 1 Benchmark for LLMs | LLM Reference</a></li>
+<li><a href="https://github.com/QwenLM/qwen-code/releases">Releases · QwenLM / qwen - code · GitHub</a></li>
+<li><a href="https://github.com/QwenLM/qwen-code">GitHub - QwenLM / qwen - code : Open-source AI coding agent for...</a></li>
+<li><a href="https://app.opencve.io/cve/CVE-2026-162251">CVE-2026-162251 - Vulnerability Details - OpenCVE</a></li>
+<li><a href="https://www.rapid7.com/db/vulnerabilities/cve-2026-162251/">CVE-2026-162251: websockets ws: ws is an open source ... - Rapid7</a></li>
 
 </ul>
 </details>
 
-**标签**: `#open-weight-models`, `#mixture-of-experts`, `#model-licensing`, `#llm-benchmarks`, `#multimodal-ai`
+**标签**: `#AI coding agents`, `#open source release`, `#agent sandboxing`, `#dependency security`, `#Qwen`
 
 ---
 
 <a id="item-tech-news-19"></a>
-### [Bakouch 推测 Muon 的 Newton-Schulz 正交化或致大模型死神经元](https://x.com/eliebakouch/status/2138832616367194457) ⭐️ 4.0/10
+### [MiniMax H3 Studio：把 MiniMax H3 与 ComfyUI 封装成桌面视频工作台](https://x.com/dhonglangll/status/2138957083517039043) ⭐️ 4.0/10
 
-Elie Bakouch 在推文中提出一个未经证实的假设：某个大模型与 Mistral 5 类似，存在约 8% 的“死”参数，并给出 2100 亿参数这一数字（原帖表述含糊，未说明这是模型总规模还是死参数的数量）。他猜测原因是 Muon 使用的 Newton-Schulz 正交化没有把非常小的奇异值 properly 推到 1，并据此推测该团队中途改用更具表达力的 NS（且似乎只用于注意力部分），以及 MiniMax M4、DeepSeek、StepFun 等改用更多 NS 步数或其他正交化方法。他还推测 MuonEq 这类变体可能有帮助，而 MuonH 会收缩所有权重、可能让本已很小的值在绝对值上更小，因而反而可能有害。整条帖没有实验、数据、基准或论文链接，属于从业者推测而非已验证结论。
+博主 @dhonglangll 在推文中推荐了一个名为 MiniMax H3 Studio 的开源桌面项目，称其以 MIT 许可发布，把 MiniMax H3 模型与 ComfyUI 后端封装成图形化视频工作台，面向需要反复制作同类产品展示视频的用户。推文列出的功能包括最多 9 张参考图、镜头预设、任务排队、实时显存监控，以及保存项目与历史生成参数，便于沿用同一套参数继续生成不同镜头。作者同时说明目前主要支持 Windows + NVIDIA、建议 8GB 显存、模型下载需数十 GB 磁盘空间，Linux 与 Intel Arc 仍属实验性支持，并称实际生成速度与可用分辨率尚待实测、商用需核对模型授权。以上均为该推文作者的描述，尚无独立测试数据或官方发布说明佐证。
 
-twitter · eliebakouch · 1月1日 03:00
+twitter · dhonglangll · 1月1日 11:14
 
-**「背景：Muon 与 Newton-Schulz」** Muon（MomentUm Orthogonalized by Newton-Schulz）是一种针对二维神经网络参数的优化器：它先取 SGD-momentum 产生的更新，再用 Newton-Schulz 迭代做正交化后处理，然后才应用到参数上。Newton-Schulz 是一种快速正交化算法，Bakouch 的假设正是围绕这一迭代能否把非常小的奇异值推到 1 展开。
+**「背景」** ComfyUI 是以节点方式搭建工作流、在本地运行扩散与视频模型的常用工具，而 MiniMax H3 是开放权重（open-weight）的全模态视频模型，已可通过 ComfyUI 运行，覆盖文生视频、图生视频、首尾帧和参考图生视频等模式。围绕 H3 的 ComfyUI 集成此前已有多例，例如为官方 8 步 PDD 加速 LoRA 提供原生 ComfyUI 支持的第三方项目，因此这类桌面封装属于既有生态之上的界面层，而非新的模型能力。
 
-**「对使用者的意义」** 由于该帖没有实验、数据或论文支撑，它不足以作为更换优化器或调整 NS 步数的依据。对正在使用 Muon 的团队，可以核实的适用边界是：Muon 应用于隐藏层参数，标量与向量参数以及输入、输出层仍需用 AdamW 等标准方法优化，4D 卷积参数则需展平其后三维再处理。
+**「影响」** 对打算商用的用户来说，需要区分两层许可：推文提到的 MIT 只覆盖这个封装应用，而底层模型另有约束——第三方整理的资源列表指出 H3 权重采用 H3 Community License，属开放权重而非 OSI 开源，商用前应阅读许可条款；另有资料称该许可排除美国、欧盟、英国和韩国。硬件方面，推文建议的 8GB 显存与外部资料中“8GB 显卡即可运行、默认 INT8 模型约 21GB”的说法方向一致，但实际显存需求取决于量化与卸载设置，速度仍需自行实测。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://kellerjordan.github.io/posts/muon/">Muon : An optimizer for hidden layers in neural networks</a></li>
-<li><a href="https://huggingface.co/blog/onekq/muon-optimizer">Muon Optimizer : The Power of Collective Momentum</a></li>
+<li><a href="https://github.com/teskor-hub/minimax-h3-skill">GitHub - teskor-hub/ minimax - h 3 -skill: A Claude Code skill for...</a></li>
+<li><a href="https://github.com/Jalen-Brunson/ComfyUI-MiniMax-H3-PDD-Acc">GitHub - Jalen-Brunson/ ComfyUI - MiniMax - H 3 -PDD-Acc: Official...</a></li>
+<li><a href="https://github.com/iSk2y/awesome-minimax-h3">GitHub - iSk2y/awesome- minimax - h 3 : Curated resources for MiniMax ...</a></li>
+<li><a href="https://vdf.ai/blog/minimax-h3-local-comfyui/">MiniMax H 3 ComfyUI : Run It Locally , VRAM and Licence</a></li>
+<li><a href="https://www.dailenai.com/blog/minimax-h3-comfyui-workflow">MiniMax H 3 ComfyUI : VRAM &amp; Workflow | DailenAI</a></li>
 
 </ul>
 </details>
 
-**标签**: `#muon-optimizer`, `#llm-training`, `#dead-neurons`, `#model-optimization`, `#speculative-analysis`
+**标签**: `#ai-video-generation`, `#open-source-tools`, `#comfyui`, `#developer-tooling`, `#gpu-hardware`
 
 ---
 
 <a id="item-tech-news-20"></a>
-### [本地四模型 WebGL 基准：推理档位与模板钳制导致零输出](https://x.com/vanchYe/status/2138803706925826326) ⭐️ 4.0/10
+### [自测 4 模型本地基准：推理档位陷阱与消融方法](https://x.com/vanchYe/status/2138802764776190389) ⭐️ 4.0/10
 
-开发者 @vanchYe 发帖披露了一次在 M3 Max 128GB 上运行的四模型本地基准的方法学：四个模型使用完全相同的 3 个 WebGL 3D 提示词、10,240 token 预算，输出不做任何修改。作者指出两个"推理档位陷阱"——Agnes 3.1 Flash 在默认 xhigh 与 low 档下都会撞上 10K token 上限，必须切到官方 off 档；NemoChonk 95B 的聊天模板把 off 与 none 硬钳制为 low，结果它把全部 10,240 token 花在 think 块内，三个场景都返回 0 字节 HTML。自报吞吐为 Agnes 3.1 Flash 47.2/49.0/49.9 tok/s（未启用 MTP 的纯自回归解码，输出 20.0/17.3/10.1 KB）、Swift Qwen4 35B 76.9/102.8/99.0 tok/s、Muse Glimmer 30B 68.5/66.1/64.5 tok/s，三者均无 JS 错误，画面以 960x540 30fps 录制后合成到 1080p。作者还称对量化模型做了 BF16 消融：在 32 组提示对上提取中英双语拒绝方向，仅对第 14–35 层的 44 个残差写入矩阵做正交化并从原始 BF16 权重单遍量化到 8-bit，256 个 4-bit 路由专家、20B n-gram 表、MTP 头与视觉塔未改动；6 个良性探针下无模型触发拒绝语言，但完整非空回复数分别为 Agnes 6/6、Swift 6/6、Muse 4/6、NemoChonk 2/6。以上数字均为作者自报，帖中未提供可独立复核的方法细节。
+开发者 @vanchYe 公布了一次自测的本地基准：在 M3 Max 128GB 上，用完全相同的 3 个 WebGL 3D 提示词、10,240 token 预算和“不修改输出”的规则跑了 4 个模型，并强调其中两个模型是被推理档位设置而非模型能力拖垮的——Agnes 3.1 Flash 在默认 xhigh 与 low 档下都撞上 1 万 token 上限，直到切到官方 off 档；NemoChonk 95B 的聊天模板会把 off/none 强制改写为 low，导致它把全部 10,240 token 花在 think 块里，3 个场景的 HTML 输出均为 0 字节。作者给出的吞吐为 Agnes 3.1 Flash 47.2/49.0/49.9 tok/s（未启用 MTP，输出 20.0/17.3/10.1 KB）、Swift Qwen4 35B 76.9/102.8/99.0 tok/s、Muse Glimmer 30B 68.5/66.1/64.5 tok/s，三者均报告 0 个 JS 错误，录屏统一为 960x540 30fps 再合成到 1080p。他还描述了对量化模型做“外科式”BF16 消融的流程：在 32 组提示对上提取中英双语拒答方向，只把第 14 至 35 层的 44 个残差写入矩阵从原始 BF16 权重正交化后单次量化到 8-bit，256 个 4-bit 路由专家、20B n-gram 表、MTP 头和视觉塔均未改动；在 6 个良性探针（512 token 上限）下没有模型触发拒答措辞，但非空回复数分别为 Agnes 6/6、Swift 6/6、Muse 4/6、NemoChonk 2/6（后两者多因 think 被截断）。所有数字均为作者自测、尚无独立复现，原帖在句中截断，所提模型名称也无法从所给材料核实。
 
-twitter · vanchYe · 1月1日 01:05
+twitter · vanchYe · 1月1日 01:01
 
-**「NemoChonk 95B 的来历」** 帖中的 NemoChonk 95B 对应 Mistral 与 NVIDIA 联合预训练的 Mistral 5 Nano Preview（NemoChonk-Nano-95B-A7B），2026 年 12 月 17 日发布，是 95.2B 参数、6.7B 激活的 MoE 模型。Mistral 表示该预览版沿用此前版本的安全后训练方法，在 StrongREJECT、JailbreakBench 与 AgentHarm 网络子集等恶意请求基准上的拒绝率为 97.7%–100%——这也解释了作者为何要在帖中额外做拒绝方向消融与拒绝探针测试。
+**「背景」** 消融（abliteration）指从权重中定位并移除模型的拒答方向，社区已发布过此类衍生版本，例如 Hugging Face 上的 NemoChonk-Nano-95B-A7B-OBLITERATED 就以 1:1 配对方式与原版 NemoChonk 在相同 vLLM 服务栈、T=0.4/top\_p=0.95/max\_tokens=2048 设置下做了三轮能力对比。同一平台上还有名为 Agnes-3.1-Flash-Uncensored-oQ4e-mtp 的仓库，被描述为 64B 参数的图文到文本模型，其命名同时对应帖中的消融与 MTP 两项设置。另需注意，第三方报道指出 NemoChonk 系列公开的基准表来自厂商自报，截至 2026 年 12 月 18 日 Artificial Analysis 的公开模型页尚未收录相关模型，因此没有外部复现。
 
-**「对本地推理测试者的影响」** 对本地推理用户，这条注意事项意味着在比较不同模型前应先确认推理档位设置真的生效：llama.cpp 会把 reasoning\_effort: none 映射为 thinking off，并提供 --default-chat-template-kwargs 设置服务器级默认值，同时服务器支持 --reasoning-budget，通过提前追加结束序列来限制推理 token 数并强制进入助手回复轮次。若聊天模板把高档位钳制回低档，模型可能在预算内只产出思考内容，使基准结果失去可比性。
+**「影响」** 对自行做本地评测的人，最直接的可操作结论是：不能只看请求里传入的 reasoning-effort 参数，聊天模板可能把它改写成别的档位，因此需要确认实际生效的设置，并把“零字节/空回复”单列为失败指标——否则模型可能把整个 token 预算耗在思考块上，使横向对比失真。此外，工具结果显示 Muse Glimmer 1.5 30B 与 Swift Qwen 4 35B A3B 的消融或量化衍生版本已在模型索引站点和仓库列表中出现，取用这类权重的使用者需要自行确认哪些矩阵被改动过。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">mistralai/NemoChonk-Nano-95B-A7B-Preview · Hugging Face</a></li>
-<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a></li>
-<li><a href="https://unsloth.ai/docs/models/mistral-5-nemochonk">Mistral 5 Nano (NemoChonk 95B) - How to Run Locally</a></li>
-<li><a href="https://gpuwerk.com/blog/reasoning-model-token-budget/">Reasoning model token budget : thinking cost on local GPUs</a></li>
-<li><a href="https://github.com/ggml-org/llama.cpp/discussions/21445">Dynamically adjusting `reasoning-budget` per chat prediction ...</a></li>
+<li><a href="https://huggingface.co/OBLITERATUS/NemoChonk-Nano-95B-A7B-OBLITERATED">NemoChonk-Nano-95B-A7B-OBLITERATED - Hugging Face</a></li>
+<li><a href="https://www.orcarouter.ai/blog/nemochonk-nano-flash-open-weights">NemoChonk Nano and Flash: Open Weights, Big Hardware</a></li>
+<li><a href="https://huggingface.co/vanch007/Agnes-3.1-Flash-Uncensored-oQ4e-mtp">Agnes-3.1-Flash-Uncensored-oQ4e-mtp - Hugging Face</a></li>
+<li><a href="https://abliteratedmodels.org/method/heretic/">Heretic — 768 Models Indexed</a></li>
+<li><a href="https://worldairankings.com/new/">Newly listed open-source AI models and projects</a></li>
 
 </ul>
 </details>
 
-**标签**: `#llm-benchmarking`, `#local-inference`, `#model-evaluation`, `#apple-silicon`, `#abliteration`
+**标签**: `#llm-benchmarking`, `#local-inference`, `#model-evaluation`, `#abliteration`, `#apple-silicon`
 
 ---
 {% endraw %}
